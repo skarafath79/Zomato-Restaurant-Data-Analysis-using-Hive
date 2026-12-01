@@ -1,0 +1,617 @@
+Restaurant ID,Restaurant Name,Country Code,City,Address,Locality,Longitude,Latitude,Cuisines,Average Cost for two,Currency,Has Table booking,Has Online delivery,Price range,Aggregate rating,Rating color,Rating text,Votes
+18000001,Grand Cafe,189,Cape Town,"42, Camps Bay, Cape Town",Camps Bay,18.453328,-33.929557,Momos,1332,Rand(R),No,No,4,3.1,Orange,Average,452
+18000002,Saffron Eatery,214,Abu Dhabi,"66, Yas Island, Abu Dhabi",Yas Island,54.393582,24.453517,"Mughlai, Pizza",204,Emirati Diram(AED),No,No,2,4.2,Green,Very Good,626
+18000003,Pepper Brasserie,1,Noida,"292, Sector 104, Noida",Sector 104,77.389073,28.516069,"South Indian, Beverages, Coastal, Mexican",900,Indian Rupees(Rs.),No,No,2,3.9,Yellow,Good,305
+18000004,Mughal Bowl,1,Ahmedabad,"114, Bodakdev, Ahmedabad",Bodakdev,72.596707,23.016565,"Beverages, Continental, Desserts, American",315,Indian Rupees(Rs.),No,No,1,2.4,Red,Poor,118
+18000005,Olive Social,1,Bengaluru,"27, HSR Layout, Bengaluru",HSR Layout,77.602548,12.934933,"Mediterranean, Japanese",1510,Indian Rupees(Rs.),No,No,3,2.6,Orange,Average,91
+18000006,Masala Table,184,Singapore,"290, Orchard Road, Singapore",Orchard Road,103.810574,1.357136,"Continental, Kebab, Chinese",110,Dollar($),No,No,2,3.8,Yellow,Good,141
+18000007,Artisan Garden,1,New Delhi,"161, Greater Kailash, New Delhi",Greater Kailash,77.209843,28.639869,"Lebanese, Seafood",530,Indian Rupees(Rs.),No,Yes,1,4.2,Green,Very Good,915
+18000008,Oak Brasserie,1,Chennai,"40, Mylapore, Chennai",Mylapore,80.234393,13.094403,"Desserts, Mithai, South Indian",875,Indian Rupees(Rs.),No,Yes,2,3.9,Yellow,Good,877
+18000009,Ginger Cantina,1,Jaipur,"202, Malviya Nagar, Jaipur",Malviya Nagar,75.808306,26.940555,"Desserts, Mithai, Healthy Food",500,Indian Rupees(Rs.),No,No,2,4.8,Dark Green,Excellent,530
+18000010,Terrace Junction,1,Kolkata,"109, New Town, Kolkata",New Town,88.338658,22.610581,"Japanese, South Indian",680,Indian Rupees(Rs.),No,Yes,2,3.3,Orange,Average,72
+18000011,Rustic Hub,1,Hyderabad,"75, Jubilee Hills, Hyderabad",Jubilee Hills,78.498975,17.422328,Coastal,1105,Indian Rupees(Rs.),No,No,2,4.0,Green,Very Good,758
+18000012,Maple Bakehouse,1,Kolkata,"258, Salt Lake, Kolkata",Salt Lake,88.397548,22.559786,Chinese,370,Indian Rupees(Rs.),No,No,1,3.1,Orange,Average,418
+18000013,Crimson Co.,1,Jaipur,"118, Vaishali Nagar, Jaipur",Vaishali Nagar,75.782584,26.883205,"Street Food, Mexican, Bakery, Asian",655,Indian Rupees(Rs.),No,No,2,4.8,Dark Green,Excellent,781
+18000014,Bamboo Plate,214,Abu Dhabi,"32, Corniche, Abu Dhabi",Corniche,54.351305,24.422058,Healthy Food,393,Emirati Diram(AED),Yes,Yes,3,2.5,Orange,Average,416
+18000015,Ginger Bar & Grill,1,Ahmedabad,"85, SG Highway, Ahmedabad",SG Highway,72.609722,22.993676,"Mughlai, Asian, Japanese, Street Food",370,Indian Rupees(Rs.),No,No,1,4.4,Green,Very Good,183
+18000016,,1,Bengaluru,"179, Indiranagar, Bengaluru",Indiranagar,77.606015,12.991285,"Coastal, Healthy Food, Fast Food",1630,Indian Rupees(Rs.),Yes,No,3,3.9,Yellow,Good,156
+18000017,Mughal Express,1,Jaipur,"50, Malviya Nagar, Jaipur",Malviya Nagar,75.769336,26.924354,"Bakery, Kebab",1555,Indian Rupees(Rs.),No,No,3,2.8,Orange,Average,48
+18000018,Golden Co.,184,Singapore,"90, Clarke Quay, Singapore",Clarke Quay,103.822198,1.328530,Thai,205,Dollar($),No,No,3,2.8,Orange,Average,243
+18000019,Nutmeg Kitchen,1,Mumbai,"239, Colaba, Mumbai",Colaba,72.874526,19.069610,"Italian, Lebanese",1160,Indian Rupees(Rs.),No,No,2,4.5,Dark Green,Excellent,1821
+18000020,Mughal Bakehouse,1,Chandigarh,"135, Sector 26, Chandigarh",Sector 26,76.782232,30.730727,"Thai, Burger",1585,Indian Rupees(Rs.),Yes,Yes,3,2.7,Orange,Average,154
+18000021,Ember House,1,Pune,"64, FC Road, Pune",FC Road,73.839102,18.556747,"Mexican, Mediterranean, Fast Food",560,Indian Rupees(Rs.),Yes,Yes,2,3.0,Orange,Average,115
+18000022,Ember Flame,189,Cape Town,"86, Sea Point, Cape Town",Sea Point,18.451463,-33.943604,"Street Food, Chinese",296,Rand(R),No,Yes,1,0.0,White,Not Rated,3
+18000023,Green Brasserie,1,Pune,"175, Koregaon Park, Pune",Koregaon Park,73.879041,18.513978,"American, Kebab",1545,Indian Rupees(Rs.),No,Yes,3,3.2,Orange,Average,115
+18000024,Bistro Bistro,1,Ahmedabad,"119, Navrangpura, Ahmedabad",Navrangpura,72.606948,22.985828,"Mithai, Desserts, Momos",1205,Indian Rupees(Rs.),Yes,Yes,3,2.8,Orange,Average,303
+18000025,Tandoor Lounge,1,Ahmedabad,"227, Navrangpura, Ahmedabad",Navrangpura,72.553965,23.025691,"Burger, Continental, Japanese, Asian",1505,Indian Rupees(Rs.),Yes,Yes,3,3.6,Yellow,Good,189
+18000026,Velvet Plate,214,Dubai,"64, Downtown Dubai, Dubai",Downtown Dubai,55.269054,25.208697,"Chinese, Mexican, Fast Food",129,Emirati Diram(AED),No,No,1,2.8,Orange,Average,264
+18000027,Bistro Garden,1,Hyderabad,"28, Secunderabad, Hyderabad",Secunderabad,78.519754,17.410732,"Coastal, Biryani, Chinese, Rajasthani",625,Indian Rupees(Rs.),No,Yes,2,2.6,Orange,Average,173
+18000028,Lotus Plate,1,Jaipur,"13, Malviya Nagar, Jaipur",Malviya Nagar,75.782230,26.951350,"Mithai, Chinese",315,Indian Rupees(Rs.),No,No,1,2.8,Orange,Average,433
+18000029,Bistro Co.,1,  chennai ,"88, Velachery, Chennai",Velachery,80.267658,13.087595,"Italian, Healthy Food, Asian",655,Indian Rupees(Rs.),No,Yes,2,3.0,Orange,Average,274
+18000030,Masala Hub,1,Chennai,"220, T. Nagar, Chennai",T. Nagar,80.302453,13.075862,"Rajasthani, Chinese, Mughlai",1195,Indian Rupees(Rs.),No,No,3,4.9,Dark Green,Excellent,797
+18000031,Spice Plate,1,Bengaluru,"34, HSR Layout, Bengaluru",HSR Layout,77.589045,12.961985,"South Indian, Asian, Mughlai",465,Indian Rupees(Rs.),No,Yes,1,3.9,Yellow,Good,141
+18000032,Spice Darbar,1,Pune,"262, Kothrud, Pune",Kothrud,73.877096,18.521060,Seafood,950,Indian Rupees(Rs.),No,Yes,2,3.0,Orange,Average,246
+18000033,Green Courtyard,1,Pune,"270, Baner, Pune",Baner,73.827677,18.534975,"Pizza, Cafe, Mithai, Mediterranean",825,Indian Rupees(Rs.),No,No,2,2.3,Red,Poor,426
+18000034,Harvest Co.,1,Mumbai,"106, Colaba, Mumbai",Colaba,72.867553,19.090354,"American, Thai, Burger",1055,Indian Rupees(Rs.),No,Yes,2,4.6,Dark Green,Excellent,852
+18000035,Blue Palace,1,Chandigarh,"242, Sector 35, Chandigarh",Sector 35,76.766424,30.763277,"Chinese, Desserts",1345,Indian Rupees(Rs.),Yes,Yes,3,3.1,Orange,Average,68
+18000036,Tandoor Grill,1,Hyderabad,"29, Banjara Hills, Hyderabad",Banjara Hills,78.494878,17.366006,"Biryani, American",330,Indian Rupees(Rs.),Yes,Yes,1,2.7,Orange,Average,420
+18000037,Ginger Table,1,Gurugram,"238, Sohna Road, Gurugram",Sohna Road,76.990218,28.485830,"South Indian, Mithai",1035,Indian Rupees(Rs.),No,Yes,2,2.8,Orange,Average,109
+18000038,Rustic Brasserie,1,Hyderabad,"184, Gachibowli, Hyderabad",Gachibowli,78.493923,17.367466,"Italian, Desserts, American",1000,Indian Rupees(Rs.),No,Yes,2,3.4,Orange,Average,240
+18000039,Blue Table,1,Chennai,"143, Mylapore, Chennai",Mylapore,80.306642,13.081201,"Momos, North Indian, Ice Cream",560,Indian Rupees(Rs.),Yes,Yes,2,2.4,Red,Poor,131
+18000040,Veranda Garden,1,Chennai,"297, Anna Nagar, Chennai",Anna Nagar,80.288587,13.112584,Rajasthani,1680,Indian Rupees(Rs.),No,No,3,2.9,Orange,Average,68
+18000041,Royal Cafe,214,Dubai,"55, DIFC, Dubai",DIFC,55.249931,25.237823,Momos,280,Emirati Diram(AED),No,Yes,2,0.0,White,Not Rated,1
+18000042,Banyan Social,1,Chandigarh,"147, Sector 35, Chandigarh",Sector 35,76.775561,30.730623,"Coastal, Biryani, Burger",500,Indian Rupees(Rs.),No,Yes,1,4.4,Green,Very Good,285
+18000043,Heritage Hub,1,Pune,"167, Shivaji Nagar, Pune",Shivaji Nagar,73.834345,18.492196,"Seafood, Coastal",1275,Indian Rupees(Rs.),Yes,Yes,3,4.7,Dark Green,Excellent,2125
+18000044,Pepper Eatery,1,Gurugram,"33, Cyber Hub, Gurugram",Cyber Hub,77.016688,28.442610,"American, Italian",2340,Indian Rupees(Rs.),No,Yes,3,4.4,Green,Very Good,1968
+18000045,Terrace Junction,214,Dubai,"174, Jumeirah, Dubai",Jumeirah,55.282874,25.208040,"Lebanese, Biryani",199,Emirati Diram(AED),No,No,2,4.2,Green,Very Good,266
+18000046,Saffron Terrace,1,Noida,"299, Sector 18, Noida",Sector 18,77.397145,28.534124,Japanese,700,Indian Rupees(Rs.),No,Yes,2,3.0,Orange,Average,334
+18000047,Coastal Terrace,1,Chandigarh,"265, Sector 35, Chandigarh",Sector 35,76.818858,30.725960,"North Indian, Italian",1025,Indian Rupees(Rs.),No,No,2,3.5,Yellow,Good,328
+18000048,Lotus Brasserie,1,New Delhi,"291, Rajouri Garden, New Delhi",Rajouri Garden,77.205528,28.581341,"Bakery, Healthy Food, Chinese",1060,Indian Rupees(Rs.),No,No,2,2.7,Orange,Average,239
+18000049,Bistro Bakehouse,1,Ahmedabad,"158, Bodakdev, Ahmedabad",Bodakdev,72.570142,23.035926,Fast Food,615,Indian Rupees(Rs.),No,Yes,2,4.4,Green,Very Good,169
+18000050,Bistro Co.,1,New Delhi,"80, Khan Market, New Delhi",Khan Market,77.169539,28.635395,"Kebab, Street Food, Continental",725,Indian Rupees(Rs.),No,Yes,2,2.4,Red,Poor,395
+18000051,Silver Bakehouse,1,Ahmedabad,"247, SG Highway, Ahmedabad",SG Highway,72.589965,22.986335,"Continental, Lebanese, Momos",830,Indian Rupees(Rs.),No,No,2,4.0,Green,Very Good,1039
+18000052,Veranda Diner,215,London,"247, Soho, London",Soho,-0.140152,51.522719,Burger,52,Pounds(£),No,No,2,3.4,Orange,Average,418
+18000053,Heritage Express,1,Noida,"271, Sector 62, Noida",Sector 62,77.364942,28.512890,"Mediterranean, Coastal, Bakery",1130,Indian Rupees(Rs.),No,Yes,2,4.2,Green,Very Good,375
+18000054,Mughal Garden,1,Kolkata,"27, New Town, Kolkata",New Town,88.341074,22.604745,Japanese,710,Indian Rupees(Rs.),No,Yes,2,4.1,Green,Very Good,918
+18000055,Little Brasserie,1,New Delhi,"44, Karol Bagh, New Delhi",Karol Bagh,77.180697,28.629081,"Continental, Biryani, Cafe, Rajasthani",590,Indian Rupees(Rs.),No,Yes,1,3.0,Orange,Average,410
+18000056,Olive Garden,1,Ahmedabad,"153, SG Highway, Ahmedabad",SG Highway,72.534080,23.060267,"Street Food, Lebanese, Bakery, Thai",365,Indian Rupees(Rs.),No,yes ,1,3.9,Yellow,Good,987
+18000057,Coastal Pantry,1,Noida,"57, Sector 62, Noida",Sector 62,77.352599,28.501948,Street Food,620,Indian Rupees(Rs.),No,No,2,0.0,White,Not Rated,3
+18000058,Pepper Garden,1,Chandigarh,"201, Elante Mall, Chandigarh",Elante Mall,76.794791,30.721896,"Mughlai, Coastal",935,Indian Rupees(Rs.),No,Yes,2,4.5,Dark Green,Excellent,502
+18000059,Masala Junction,1,Bengaluru,"200, MG Road, Bengaluru",MG Road,77.564039,13.010834,"Rajasthani, Kebab, Chinese",2835,Indian Rupees(Rs.),Yes,Yes,4,3.1,Orange,Average,148
+18000060,Courtyard Eatery,1,Mumbai,"90, Powai, Mumbai",Powai,72.903136,19.097130,"Chinese, Biryani",1110,Indian Rupees(Rs.),No,Yes,2,3.0,Orange,Average,267
+18000061,Courtyard Bistro,1,Gurugram,"247, Sector 29, Gurugram",Sector 29,77.060635,28.476553,"Italian, Street Food",1300,Indian Rupees(Rs.),Yes,No,2,4.7,Dark Green,Excellent,1566
+18000062,Tandoor Grill,1,Kolkata,"123, Salt Lake, Kolkata",Salt Lake,88.392927,22.586205,"Cafe, Mughlai, Biryani",390,Indian Rupees(Rs.),No,No,1,4.5,Dark Green,Excellent,1642
+18000063,Silk Bar & Grill,1,Pune,"165, Shivaji Nagar, Pune",Shivaji Nagar,73.841333,18.504649,"Japanese, Burger",420,Indian Rupees(Rs.),No,Yes,1,4.0,Green,Very Good,284
+18000064,Rustic Pantry,1,Ahmedabad,"254, Prahlad Nagar, Ahmedabad",Prahlad Nagar,72.570121,23.038463,"Chinese, Thai",1050,Indian Rupees(Rs.),Yes,Yes,3,3.9,Yellow,Good,89
+18000065,Cedar Flame,189,Cape Town,"149, Sea Point, Cape Town",Sea Point,18.393581,-33.891280,"Beverages, Burger, South Indian",285,Rand(R),No,Yes,1,2.2,Red,Poor,124
+18000066,Bamboo Diner,1,Kolkata,"24, Salt Lake, Kolkata",Salt Lake,88.401329,22.566698,Fast Food,1840,Indian Rupees(Rs.),No,No,3,4.5,Dark Green,Excellent,992
+18000067,Bistro Bistro,1,Mumbai,"263, Powai, Mumbai",Powai,72.844560,19.081916,"Cafe, Healthy Food, Beverages, Pizza",445,Indian Rupees(Rs.),No,No,1,2.8,Orange,Average,203
+18000068,Ember Bakehouse,1,Kolkata,"263, Esplanade, Kolkata",Esplanade,88.382892,22.576744,"Biryani, Momos",535,Indian Rupees(Rs.),No,Yes,2,2.5,Orange,Average,190
+18000069,Harvest Pavilion,214,Dubai,"221, Dubai Marina, Dubai",Dubai Marina,55.289978,25.190126,"Seafood, Italian, Continental",239,Emirati Diram(AED),No,No,2,4.8,Dark Green,Excellent,1962
+18000070,Lotus Co.,1,Gurugram,"80, Cyber Hub, Gurugram",Cyber Hub,77.055318,28.427982,"Mughlai, Healthy Food, Street Food, Asian",1420,Indian Rupees(Rs.),No,Yes,2,2.3,Red,Poor,295
+18000071,Bistro Plate,1,Kolkata,"32, Esplanade, Kolkata",Esplanade,88.371377,22.608976,"Mexican, Continental, Italian",695,Indian Rupees(Rs.),No,Yes,2,2.3,Red,Poor,23
+18000072,Olive Courtyard,1,Pune,"233, Kothrud, Pune",Kothrud,73.822556,18.558988,Japanese,335,Indian Rupees(Rs.),No,No,1,3.3,Orange,Average,46
+18000073,Oak Garden,166,Doha,"124, West Bay, Doha",West Bay,51.567937,25.260300,"Ice Cream, Japanese, North Indian",128,Qatari Rial(QR),No,No,1,3.8,Yellow,Good,319
+18000074,Royal Kitchen,214,Abu Dhabi,"250, Khalidiya, Abu Dhabi",Khalidiya,54.404561,24.449205,"Cafe, American, Bakery",174,Emirati Diram(AED),No,No,2,2.2,Red,Poor,154
+18000075,Ember Pantry,1,Bengaluru,"285, MG Road, Bengaluru",MG Road,77.584416,12.988351,"Mughlai, Burger",2025,Indian Rupees(Rs.),Yes,No,3,2.7,Orange,Average,366
+18000076,Lotus Kitchen,1,Hyderabad,"189, Madhapur, Hyderabad",Madhapur,78.490599,17.363421,"Thai, Mediterranean",1785,Indian Rupees(Rs.),Yes,Yes,3,2.5,Orange,Average,313
+18000077,Nutmeg Bowl,1,Jaipur,"169, Vaishali Nagar, Jaipur",Vaishali Nagar,75.813692,26.889895,"Cafe, Lebanese, Mediterranean",270,Indian Rupees(Rs.),No,No,1,4.6,Dark Green,Excellent,1745
+18000078,Terrace Bar & Grill,1,Ahmedabad,"214, Prahlad Nagar, Ahmedabad",Prahlad Nagar,72.563501,23.041863,"Italian, Mediterranean",285,Indian Rupees(Rs.),No,No,1,3.5,Yellow,Good,244
+18000079,Ember Bakehouse,216,New York,"90, Brooklyn, New York",Brooklyn,-74.021765,40.735090,Continental,100,Dollar($),No,No,2,4.2,Green,Very Good,1138
+18000080,Velvet House,1,Bengaluru,"152, Whitefield, Bengaluru",Whitefield,77.595564,12.965895,"Lebanese, Italian, Chinese",3520,Indian Rupees(Rs.),Yes,No,4,2.8,Orange,Average,359
+18000081,Bistro House,214,Abu Dhabi,"187, Yas Island, Abu Dhabi",Yas Island,54.411962,24.461480,Kebab,632,Emirati Diram(AED),Yes,Yes,4,4.4,Green,Very Good,1681
+18000082,Courtyard Cantina,1,Hyderabad,"284, Jubilee Hills, Hyderabad",Jubilee Hills,78.459751,17.421597,"North Indian, Coastal, Seafood",1010,Indian Rupees(Rs.),No,Yes,2,2.6,Orange,Average,49
+18000083,Modern Bar & Grill,1,Hyderabad,"82, Jubilee Hills, Hyderabad",Jubilee Hills,78.502197,17.383967,Lebanese,1030,Indian Rupees(Rs.),No,Yes,2,0.0,White,Not Rated,0
+18000084,Little Darbar,1,Noida,"33, Sector 62, Noida",Sector 62,77.413754,28.507246,"Asian, Burger",375,Indian Rupees(Rs.),No,Yes,1,2.3,Red,Poor,195
+18000085,Mughal Table,1,Jaipur,"111, C-Scheme, Jaipur",C-Scheme,75.808860,26.945758,"Thai, Rajasthani, Pizza",345,Indian Rupees(Rs.),No,Yes,1,2.8,Orange,Average,298
+18000086,Bistro Bar & Grill,14,Sydney,"204, Surry Hills, Sydney",Surry Hills,151.173342,-33.858118,"Chinese, Biryani",66,Dollar($),No,Yes,2,2.4,Red,Poor,261
+18000087,Ginger Eatery,1,Chennai,"133, Anna Nagar, Chennai",Anna Nagar,80.304858,13.050551,"Chinese, Asian, Street Food",930,Indian Rupees(Rs.),No,No,2,4.3,Green,Very Good,1234
+18000088,Grand Grill,1,Chennai,"120, Anna Nagar, Chennai",Anna Nagar,80.305066,13.090689,"Healthy Food, South Indian, Mithai, Thai",1400,Indian Rupees(Rs.),No,No,3,2.9,Orange,Average,318
+18000089,Golden Flame,1,New Delhi,"145, Connaught Place, New Delhi",Connaught Place,77.176432,28.610614,"Kebab, Street Food",1865,Indian Rupees(Rs.),No,No,3,2.2,Red,Poor,73
+18000090,Cardamom Bistro,189,Cape Town,"137, Camps Bay, Cape Town",Camps Bay,18.409680,-33.891871,"Rajasthani, Thai",802,Rand(R),no,No,3,2.7,Orange,Average,66
+18000091,Rustic Grill,1,Mumbai,"168, Lower Parel, Mumbai",Lower Parel,72.914515,19.056004,South Indian,390,Indian Rupees(Rs.),No,No,1,3.4,Orange,Average,371
+18000092,Banyan Terrace,1,Ahmedabad,"115, SG Highway, Ahmedabad",SG Highway,72.535273,23.001451,"Asian, Cafe",660,Indian Rupees(Rs.),No,Yes,2,4.1,Green,Very Good,991
+18000093,Green Brasserie,1,Chennai,"15, Nungambakkam, Chennai",Nungambakkam,80.303643,13.115134,"Bakery, Chinese",505,Indian Rupees(Rs.),No,Yes,1,4.1,Green,Very Good,257
+18000094,Terrace Co.,184,Singapore,"270, Tanjong Pagar, Singapore",Tanjong Pagar,103.852951,1.322122,"Burger, Street Food, Healthy Food",185,Dollar($),Yes,No,3,2.5,Orange,Average,446
+18000095,Little Bowl,1,Jaipur,"193, Malviya Nagar, Jaipur",Malviya Nagar,75.809706,26.931557,Continental,1430,Indian Rupees(Rs.),Yes,Yes,3,2.4,Red,Poor,134
+18000096,Crimson Terrace,1,Chennai,"18, Mylapore, Chennai",Mylapore,80.275393,13.103143,"South Indian, North Indian",885,Indian Rupees(Rs.),No,Yes,2,2.6,Orange,Average,400
+18000097,Harvest Hub,166,Doha,"254, Souq Waqif, Doha",Souq Waqif,51.508834,25.275154,"Seafood, Japanese, Mughlai, Cafe",326,Qatari Rial(QR),Yes,No,3,4.0,Green,Very Good,619
+18000098,Silk Bistro,1,Kolkata,"272, Esplanade, Kolkata",Esplanade,88.369992,22.591228,"Biryani, Fast Food, Momos",1540,Indian Rupees(Rs.),No,No,3,2.3,Red,Poor,167
+18000099,Heritage Cafe,1,Chandigarh,"265, Elante Mall, Chandigarh",Elante Mall,76.785739,30.759741,"Continental, Ice Cream, South Indian",445,Indian Rupees(Rs.),No,Yes,1,4.0,Green,Very Good,234
+18000100,Modern Plate,1,Jaipur,"249, Malviya Nagar, Jaipur",Malviya Nagar,75.824839,26.886876,Seafood,860,Indian Rupees(Rs.),Yes,No,2,2.3,Red,Poor,22
+18000101,Spice Bistro,1,Pune,"33, Koregaon Park, Pune",Koregaon Park,73.888157,18.514216,"Beverages, Kebab, Momos",1305,Indian Rupees(Rs.),No,Yes,3,4.6,Dark Green,Excellent,449
+18000102,Heritage Bowl,184,Singapore,"253, Orchard Road, Singapore",Orchard Road,103.812620,1.359551,"Fast Food, Burger, Street Food, Pizza",71,Dollar($),No,No,2,3.6,Yellow,Good,390
+18000103,Saffron Bistro,1,Kolkata,"274, New Town, Kolkata",New Town,88.354566,22.546050,Japanese,1220,Indian Rupees(Rs.),Yes,Yes,3,4.0,Green,Very Good,91
+18000104,Rustic Kitchen,1,Mumbai,"174, Colaba, Mumbai",Colaba,72.897028,19.097684,"Italian, Momos, Seafood",865,Indian Rupees(Rs.),No,No,2,4.2,Green,Very Good,840
+18000105,Classic Cantina,1,New Delhi,"24, Rajouri Garden, New Delhi",Rajouri Garden,77.210391,28.625360,"Rajasthani, Continental, Coastal",2345,Indian Rupees(Rs.),No,Yes,3,3.3,Orange,Average,440
+18000106,Pepper Darbar,1,Ahmedabad,"12, Navrangpura, Ahmedabad",Navrangpura,72.567453,23.009203,Mughlai,1580,Indian Rupees(Rs.),Yes,No,3,4.9,Dark Green,Excellent,361
+18000107,Masala Diner,1,Gurugram,"248, Cyber Hub, Gurugram",Cyber Hub,76.989981,28.420208,"Lebanese, Mediterranean, Bakery",1085,Indian Rupees(Rs.),No,Yes,2,4.3,Green,Very Good,865
+18000108,Crimson Kitchen,1,Chennai,"287, T. Nagar, Chennai",T. Nagar,80.238900,13.079430,"Lebanese, Mithai, Japanese",1060,Indian Rupees(Rs.),No,No,2,3.8,Yellow,Good,486
+18000109,Grand Room,214,Abu Dhabi,"255, Al Maryah Island, Abu Dhabi",Al Maryah Island,54.375722,24.432585,"Fast Food, Mediterranean, South Indian",186,Emirati Diram(AED),No,No,2,3.3,Orange,Average,231
+18000110,Copper Grill,1,Chennai,"268, Nungambakkam, Chennai",Nungambakkam,80.263087,13.102497,"Asian, Desserts, Healthy Food, Lebanese",580,Indian Rupees(Rs.),No,No,2,4.1,Green,Very Good,743
+18000111,Silk Pavilion,1,Bengaluru,"48, MG Road, Bengaluru",MG Road,77.612038,12.940858,North Indian,2520,Indian Rupees(Rs.),No,No,3,4.8,Dark Green,Excellent,1283
+18000112,Nutmeg Palace,184,Singapore,"109, Orchard Road, Singapore",Orchard Road,103.832074,1.315556,Beverages,85,Dollar($),No,Yes,2,3.9,Yellow,Good,1130
+18000113,Heritage Social,1,Bengaluru,"180, Koramangala, Bengaluru",Koramangala,77.611138,12.942721,American,325,Indian Rupees(Rs.),No,No,1,3.8,Yellow,Good,494
+18000114,Heritage Diner,1,Chennai,"234, Velachery, Chennai",Velachery,80.275339,13.103193,"Thai, Healthy Food, Burger",825,Indian Rupees(Rs.),Yes,No,2,2.4,Red,Poor,460
+18000115,Urban Table,1,Pune,"240, Baner, Pune",Baner,73.823825,18.518851,Pizza,925,Indian Rupees(Rs.),No,No,2,3.0,Orange,Average,71
+18000116,Saffron Palace,166,Doha,"80, The Pearl, Doha",The Pearl,51.535403,25.316877,"Asian, Continental",188,Qatari Rial(QR),Yes,Yes,2,3.9,Yellow,Good,292
+18000117,Grand Co.,1,Ahmedabad,"216, Bodakdev, Ahmedabad",Bodakdev,72.545636,22.983672,"Mithai, Biryani, Mediterranean, Bakery",590,Indian Rupees(Rs.),Yes,Yes,2,3.9,Yellow,Good,316
+18000118,Silk Courtyard,14,Sydney,"289, CBD, Sydney",CBD,151.194574,-33.878223,Rajasthani,65,Dollar($),Yes,No,2,3.8,Yellow,Good,956
+18000119,Golden Palace,1,New Delhi,"287, Khan Market, New Delhi",Khan Market,77.174376,28.590710,"American, Beverages, Street Food",490,Indian Rupees(Rs.),No,Yes,1,0.0,White,Not Rated,2
+18000120,Crimson House,1,Pune,"274, Baner, Pune",Baner,73.836605,18.485870,"Pizza, Mughlai, Bakery",1500,Indian Rupees(Rs.),Yes,No,3,0.0,White,Not Rated,1
+18000121,Courtyard Plate,1,New Delhi,"75, Hauz Khas Village, New Delhi",Hauz Khas Village,77.185838,28.619160,Mughlai,765,Indian Rupees(Rs.),No,No,2,invalid,Dark Green,Excellent,2064
+18000122,Saffron Garden,1,Bengaluru,"79, Jayanagar, Bengaluru",Jayanagar,77.564569,12.988164,"Bakery, Asian, American",530,Indian Rupees(Rs.),No,No,1,2.8,Orange,Average,413
+18000123,Ember Courtyard,1,Mumbai,"143, Powai, Mumbai",Powai,72.871722,19.102267,Chinese,900,Indian Rupees(Rs.),No,Yes,2,4.0,Green,Very Good,919
+18000124,Green Express,1,Mumbai,"111, Juhu, Mumbai",Juhu,72.876537,19.104539,"Asian, Ice Cream, Mediterranean",2170,Indian Rupees(Rs.),Yes,No,3,2.6,Orange,Average,350
+18000125,Veranda Roastery,1,Hyderabad,"198, Madhapur, Hyderabad",Madhapur,78.459909,17.382395,"Burger, Mithai, Beverages",4100,Indian Rupees(Rs.),Yes,Yes,4,3.5,Yellow,Good,13
+18000126,Nutmeg Bar & Grill,1,Chandigarh,"78, Elante Mall, Chandigarh",Elante Mall,76.783414,30.708517,Kebab,1540,Indian Rupees(Rs.),Yes,Yes,3,2.9,Orange,Average,68
+18000127,Tandoor House,184,Singapore,"282, Clarke Quay, Singapore",Clarke Quay,103.846072,1.335923,"Thai, Lebanese",162,Dollar($),No,No,3,0.0,White,Not Rated,1
+18000128,Classic Co.,1,New Delhi,"254, Karol Bagh, New Delhi",Karol Bagh,77.213520,28.632254,Biryani,1390,Indian Rupees(Rs.),Yes,Yes,3,2.3,Red,Poor,371
+18000129,Classic Plate,1,Chandigarh,"196, Sector 35, Chandigarh",Sector 35,76.759753,30.711403,"Street Food, Kebab, Mughlai, Mithai",1375,Indian Rupees(Rs.),Yes,No,3,2.2,Red,Poor,147
+18000130,Velvet House,1,Kolkata,"61, Ballygunge, Kolkata",Ballygunge,88.383906,22.593412,"Asian, Bakery, Desserts, Coastal",1020,Indian Rupees(Rs.),Yes,Yes,2,2.8,Orange,Average,29
+18000131,Nutmeg Eatery,216,New York,"156, East Village, New York",East Village,-74.039541,40.710616,"Mexican, Seafood, Italian, Beverages",73,Dollar($),No,No,2,3.5,Yellow,Good,448
+18000132,Masala Express,189,Cape Town,"228, Sea Point, Cape Town",Sea Point,18.430107,-33.923370,Fast Food,180,Rand(R),Yes,No,1,3.4,Orange,Average,166
+18000133,Heritage Co.,1,Jaipur,"17, Vaishali Nagar, Jaipur",Vaishali Nagar,75.762769,26.950003,Lebanese,765,Indian Rupees(Rs.),No,Yes,2,3.6,Yellow,Good,391
+18000134,Olive Plate,216,New York,"162, Brooklyn, New York",Brooklyn,-73.993149,40.674957,Mughlai,102,Dollar($),No,Yes,2,4.9,Dark Green,Excellent,786
+18000135,Tandoor Garden,1,Jaipur,"251, C-Scheme, Jaipur",C-Scheme,75.791146,26.875227,Burger,235,Indian Rupees(Rs.),Yes,Yes,1,4.4,Green,Very Good,1236
+18000136,Bistro Co.,1,Kolkata,"199, New Town, Kolkata",New Town,88.385710,22.604843,"North Indian, Asian, Biryani, Japanese",1800,Indian Rupees(Rs.),No,No,3,3.4,Orange,Average,174
+18000137,Rustic Express,1,Chennai,"146, Adyar, Chennai",Adyar,80.307120,13.103620,"Bakery, Mithai, Ice Cream",760,Indian Rupees(Rs.),No,Yes,2,4.6,Dark Green,Excellent,2033
+18000138,Terrace Table,189,Cape Town,"26, Sea Point, Cape Town",Sea Point,18.461542,-33.895688,"Thai, Continental",753,Rand(R),Yes,No,3,3.4,Orange,Average,108
+18000139,Silk Bistro,1,Bengaluru,"97, Malleshwaram, Bengaluru",Malleshwaram,77.569590,12.998670,Healthy Food,1235,Indian Rupees(Rs.),No,Yes,2,3.8,Yellow,Good,1034
+18000140,Grand Brasserie,1,Mumbai,"150, Juhu, Mumbai",Juhu,72.897944,19.108136,Bakery,1840,Indian Rupees(Rs.),Yes,Yes,3,3.6,Yellow,Good,210
+18000141,Lotus Bistro,1,Jaipur,"251, C-Scheme, Jaipur",C-Scheme,75.807763,26.943796,North Indian,760,Indian Rupees(Rs.),No,Yes,2,3.8,Yellow,Good,780
+18000142,Banyan Junction,1,Ahmedabad,"167, Prahlad Nagar, Ahmedabad",Prahlad Nagar,72.566654,23.006944,Pizza,820,Indian Rupees(Rs.),No,Yes,2,3.5,Yellow,Good,401
+18000143,,1,Mumbai,"279, Andheri West, Mumbai",Andheri West,72.872208,19.084100,Street Food,615,Indian Rupees(Rs.),Yes,Yes,1,2.5,Orange,Average,92
+18000144,Mughal Co.,1,Ahmedabad,"141, Prahlad Nagar, Ahmedabad",Prahlad Nagar,72.542059,23.036600,"Thai, Burger",425,Indian Rupees(Rs.),No,Yes,1,0.0,White,Not Rated,0
+18000145,Tandoor Courtyard,215,London,"223, Mayfair, London",Mayfair,-0.110298,51.512584,Momos,80,Pounds(£),No,Yes,2,3.9,Yellow,Good,993
+18000146,Velvet Hub,189,Cape Town,"105, Sea Point, Cape Town",Sea Point,18.458516,-33.947115,"Coastal, Mughlai",417,Rand(R),No,No,2,3.7,Yellow,Good,40
+18000147,Ginger Bar & Grill,1,Mumbai,"240, Fort, Mumbai",Fort,72.900716,19.071222,"Chinese, Italian",965,Indian Rupees(Rs.),No,Yes,2,4.9,Dark Green,Excellent,1232
+18000148,Cardamom Flame,1,Bengaluru,"13, HSR Layout, Bengaluru",HSR Layout,77.608669,12.946255,"Mithai, Thai",1250,Indian Rupees(Rs.),No,Yes,2,4.5,Dark Green,Excellent,1028
+18000149,Blue Pavilion,1,Ahmedabad,"197, Prahlad Nagar, Ahmedabad",Prahlad Nagar,72.534016,22.983525,"Kebab, Desserts, Healthy Food",1560,Indian Rupees(Rs.),No,No,3,3.9,Yellow,Good,245
+18000150,Cardamom Lounge,166,Doha,"240, West Bay, Doha",West Bay,51.511850,25.250572,"Coastal, Ice Cream",174,Qatari Rial(QR),No,Yes,2,2.6,Orange,Average,174
+18000151,Heritage Table,1,Pune,"80, Kothrud, Pune",Kothrud,73.835628,18.528905,"Street Food, Biryani",310,Indian Rupees(Rs.),No,No,1,2.9,Orange,Average,401
+18000152,Saffron Lounge,1,Pune,"67, FC Road, Pune",FC Road,73.849353,18.494972,"Coastal, Mithai",1605,Indian Rupees(Rs.),No,No,3,3.0,Orange,Average,81
+18000153,Veranda Courtyard,1,Gurugram,"297, DLF Phase 4, Gurugram",DLF Phase 4,77.034354,28.464677,Biryani,1875,Indian Rupees(Rs.),Yes,Yes,3,3.8,Yellow,Good,423
+18000154,Banyan Bakehouse,214,Dubai,"101, Downtown Dubai, Dubai",Downtown Dubai,55.290900,25.227803,"Italian, Healthy Food",270,Emirati Diram(AED),No,Yes,2,2.9,Orange,Average,191
+18000155,Rustic Bowl,1,Chennai,"166, T. Nagar, Chennai",T. Nagar,80.310145,13.098191,Coastal,400,Indian Rupees(Rs.),No,No,1,3.4,Orange,Average,121
+18000156,Copper Social,1,New Delhi,"268, Saket, New Delhi",Saket,77.230473,28.607663,"Healthy Food, Street Food, Beverages",1115,Indian Rupees(Rs.),No,No,2,3.0,Orange,Average,105
+18000157,Lotus Palace,1,Gurugram,"147, Sohna Road, Gurugram",Sohna Road,77.043628,28.422328,"Continental, Seafood, Rajasthani, Bakery",2320,Indian Rupees(Rs.),No,Yes,3,4.5,Dark Green,Excellent,879
+18000158,Tandoor Cafe,1,Chennai,"85, Nungambakkam, Chennai",Nungambakkam,80.288248,13.099220,"Burger, Continental",1865,Indian Rupees(Rs.),Yes,No,3,2.5,Orange,Average,232
+18000159,Terrace Hub,1,Jaipur,"227, C-Scheme, Jaipur",C-Scheme,75.810721,26.923542,"Mughlai, Burger",540,Indian Rupees(Rs.),Yes,No,2,3.8,Yellow,Good,731
+18000160,Urban Terrace,1,Gurugram,"264, Cyber Hub, Gurugram",Cyber Hub,77.062590,28.454262,Burger,350,Indian Rupees(Rs.),Yes,No,1,4.4,Green,Very Good,1886
+18000161,Cedar Eatery,1,Gurugram,"200, Sohna Road, Gurugram",Sohna Road,77.064997,28.470695,"South Indian, Kebab, North Indian, Thai",460,Indian Rupees(Rs.),No,No,1,3.5,Yellow,Good,105
+18000162,Coastal Bowl,216,New York,"100, Manhattan, New York",Manhattan,-73.981610,40.675679,Rajasthani,191,Dollar($),Yes,Yes,3,2.3,Red,Poor,14
+18000163,Royal House,1,Chandigarh,"195, Sector 17, Chandigarh",Sector 17,76.757780,30.770034,Bakery,4495,Indian Rupees(Rs.),No,Yes,4,3.9,Yellow,Good,447
+18000164,Rustic House,1,Jaipur,"289, C-Scheme, Jaipur",C-Scheme,75.769140,26.904430,"Coastal, Mediterranean",830,Indian Rupees(Rs.),No,Yes,2,3.2,Orange,Average,343
+18000165,Bistro Bistro,216,New York,"105, SoHo, New York",SoHo,-73.969341,40.733764,"South Indian, Biryani",55,Dollar($),No,Yes,2,3.2,Orange,Average,336
+18000166,Crimson Cafe,1,Chennai,"158, Anna Nagar, Chennai",Anna Nagar,80.282221,13.060407,"Fast Food, Mithai",905,Indian Rupees(Rs.),No,No,2,4.6,Dark Green,Excellent,498
+18000167,Crimson Table,1,Noida,"142, Sector 18, Noida",Sector 18,77.370125,28.552444,"Biryani, Japanese, Momos",1315,Indian Rupees(Rs.),No,Yes,3,2.6,Orange,Average,445
+18000168,Blue Hub,216,New York,"85, Brooklyn, New York",Brooklyn,-73.993580,40.729114,"Mediterranean, Bakery, Coastal",88,Dollar($),No,No,2,0.0,White,Not Rated,3
+18000169,Ginger Bowl,1,Jaipur,"90, Malviya Nagar, Jaipur",Malviya Nagar,75.815703,26.907566,"Biryani, Fast Food, Japanese",775,Indian Rupees(Rs.),No,No,2,2.6,Orange,Average,355
+18000170,Olive Table,1,Kolkata,"35, Ballygunge, Kolkata",Ballygunge,88.348906,22.552346,"Mithai, North Indian, Beverages, Mediterranean",420,Indian Rupees(Rs.),No,Yes,1,3.3,Orange,Average,115
+18000171,Pepper Pantry,184,Singapore,"116, Orchard Road, Singapore",Orchard Road,103.831880,1.340703,Kebab,104,Dollar($),No,Yes,2,2.8,Orange,Average,149
+18000172,Blue Roastery,1,New Delhi,"189, Khan Market, New Delhi",Khan Market,77.171827,28.579141,"Asian, Continental",940,Indian Rupees(Rs.),No,Yes,2,3.8,Yellow,Good,744
+18000173,Nutmeg Palace,1,Chandigarh,"171, Sector 35, Chandigarh",Sector 35,76.810831,30.703987,"Fast Food, Thai",1415,Indian Rupees(Rs.),Yes,Yes,3,4.7,Dark Green,Excellent,634
+18000174,Velvet Grill,1,Pune,"210, Kothrud, Pune",Kothrud,73.864941,18.511780,"Mughlai, North Indian, Rajasthani",605,Indian Rupees(Rs.),No,Yes,2,4.4,Green,Very Good,194
+18000175,Tandoor Roastery,1,Chennai,"89, Adyar, Chennai",Adyar,80.300091,13.071617,"Thai, Pizza",1785,Indian Rupees(Rs.),Yes,No,3,4.5,Dark Green,Excellent,1934
+18000176,Grand Diner,1,Bengaluru,"261, Jayanagar, Bengaluru",Jayanagar,77.574046,12.935371,"Mediterranean, Asian",1055,Indian Rupees(Rs.),No,No,2,3.9,Yellow,Good,976
+18000177,Banyan Hub,1,Chennai,"133, Anna Nagar, Chennai",Anna Nagar,80.304179,13.122309,"Mediterranean, Thai",655,Indian Rupees(Rs.),No,No,2,3.7,Yellow,Good,32
+18000178,Grand Bowl,1,Kolkata,"126, New Town, Kolkata",New Town,88.381577,22.605351,"Japanese, Coastal",975,Indian Rupees(Rs.),No,Yes,2,2.4,Red,Poor,11
+18000179,Velvet Brasserie,1,Pune,"195, Viman Nagar, Pune",Viman Nagar,73.843947,18.527702,"Lebanese, Healthy Food",565,Indian Rupees(Rs.),No,No,2,4.8,Dark Green,Excellent,966
+18000180,Bamboo Social,1,Mumbai,"184, Fort, Mumbai",Fort,72.909927,19.062009,"Burger, Rajasthani, North Indian",1545,Indian Rupees(Rs.),No,Yes,2,3.7,Yellow,Good,422
+18000181,Ginger Flame,184,Singapore,"96, Clarke Quay, Singapore",Clarke Quay,103.803986,1.312642,"American, South Indian, Pizza",104,Dollar($),Yes,No,2,2.4,Red,Poor,51
+18000182,Oak Room,1,Chandigarh,"11, Sector 35, Chandigarh",Sector 35,76.810475,30.695893,Seafood,800,Indian Rupees(Rs.),No,Yes,2,3.9,Yellow,Good,542
+18000183,Oak Roastery,1,Noida,"25, Sector 104, Noida",Sector 104,77.371026,28.543246,"American, Continental, Mexican",960,Indian Rupees(Rs.),No,Yes,2,0.0,White,Not Rated,1
+18000184,Royal Cantina,1,Chandigarh,"222, Sector 26, Chandigarh",Sector 26,76.769421,30.769046,"Japanese, Burger, Fast Food, Bakery",1590,Indian Rupees(Rs.),Yes,Yes,3,3.8,Yellow,Good,346
+18000185,Coastal Roastery,184,Singapore,"134, Clarke Quay, Singapore",Clarke Quay,103.820779,1.331194,Desserts,105,Dollar($),No,No,2,2.4,Red,Poor,180
+18000186,Rustic Pantry,1,Noida,"38, Sector 104, Noida",Sector 104,77.370228,28.547060,"Lebanese, Cafe, Seafood, Momos",935,Indian Rupees(Rs.),Yes,Yes,2,0.0,White,Not Rated,3
+18000187,Saffron Room,1,Ahmedabad,"18, SG Highway, Ahmedabad",SG Highway,72.546412,23.015410,"Chinese, North Indian",630,Indian Rupees(Rs.),No,Yes,2,4.3,Green,Very Good,667
+18000188,Cardamom Bar & Grill,1,Kolkata,"192, Ballygunge, Kolkata",Ballygunge,88.328504,22.557777,"American, Lebanese, Thai",245,Indian Rupees(Rs.),No,Yes,1,3.3,Orange,Average,435
+18000189,Veranda Flame,1,Gurugram,"146, Golf Course Road, Gurugram",Golf Course Road,76.994274,28.456524,"Mexican, Ice Cream",565,Indian Rupees(Rs.),No,No,1,2.2,Red,Poor,76
+18000190,Oak Co.,215,London,"167, Shoreditch, London",Shoreditch,-0.091425,51.513661,Coastal,23,Pounds(£),No,No,1,2.5,Orange,Average,315
+18000191,Grand Cafe,1,New Delhi,"258, Hauz Khas Village, New Delhi",Hauz Khas Village,77.237521,28.603433,"Burger, Coastal",930,Indian Rupees(Rs.),No,Yes,2,3.8,Yellow,Good,172
+18000192,Green Grill,215,London,"125, Covent Garden, London",Covent Garden,-0.093045,51.496965,"Continental, Street Food, Bakery, Coastal",111,Pounds(£),Yes,No,3,2.8,Orange,Average,266
+18000193,Masala Table,1,Gurugram,"92, DLF Phase 4, Gurugram",DLF Phase 4,76.987518,28.438431,Thai,1160,Indian Rupees(Rs.),No,Yes,2,3.8,Yellow,Good,783
+18000194,Courtyard Hub,216,New York,"17, SoHo, New York",SoHo,-74.019910,40.714514,"Japanese, Asian",85,Dollar($),No,No,2,3.6,Yellow,Good,171
+18000195,Bamboo Co.,1,Pune,"10, Baner, Pune",Baner,73.875930,18.502257,"Mithai, Cafe, Kebab",1085,Indian Rupees(Rs.),No,Yes,2,4.4,Green,Very Good,175
+18000196,Masala Brasserie,1,New Delhi,"184, Saket, New Delhi",Saket,77.194937,28.627405,"Pizza, Mediterranean, Fast Food",1280,Indian Rupees(Rs.),No,No,2,4.7,Dark Green,Excellent,322
+18000197,Lotus Cafe,166,Doha,"211, Souq Waqif, Doha",Souq Waqif,51.533498,25.267781,Thai,761,Qatari Rial(QR),No,No,4,4.3,Green,Very Good,2058
+18000198,Cardamom Pavilion,215,London,"156, Mayfair, London",Mayfair,-0.107476,51.509959,Rajasthani,193,Pounds(£),No,Yes,4,3.1,Orange,Average,245
+18000199,Masala Garden,216,New York,"120, Manhattan, New York",Manhattan,-73.969160,40.750396,"Burger, Biryani, Mithai",62,Dollar($),Yes,No,2,2.4,Red,Poor,343
+18000200,Royal Roastery,1,New Delhi,"103, Hauz Khas Village, New Delhi",Hauz Khas Village,77.222773,28.640278,"Italian, Mithai, Seafood, Lebanese",1890,Indian Rupees(Rs.),Yes,Yes,3,4.4,Green,Very Good,1799
+18000201,Silver Cafe,1,Chandigarh,"66, Sector 26, Chandigarh",Sector 26,76.801121,30.738508,Italian,535,Indian Rupees(Rs.),No,No,1,4.0,Green,Very Good,618
+18000202,Mughal Diner,1,Pune,"125, Shivaji Nagar, Pune",Shivaji Nagar,73.845031,18.543320,"American, Japanese, Kebab",1970,Indian Rupees(Rs.),Yes,Yes,3,3.7,Yellow,Good,20
+18000203,Crimson House,1,Mumbai,"131, Bandra West, Mumbai",Bandra West,72.878660,19.063529,"Bakery, Biryani",555,Indian Rupees(Rs.),Yes,Yes,1,3.9,Yellow,Good,953
+18000204,Cardamom Junction,1,Gurugram,"219, Sector 29, Gurugram",Sector 29,77.005382,28.421195,"Rajasthani, North Indian",1135,Indian Rupees(Rs.),No,No,2,3.0,Orange,Average,205
+18000205,Tandoor Social,1,Pune,"113, Koregaon Park, Pune",Koregaon Park,73.871677,18.527479,"North Indian, Beverages, Asian, Japanese",2055,Indian Rupees(Rs.),Yes,No,3,2.7,Orange,Average,245
+18000206,Banyan Room,1,Mumbai,"222, Powai, Mumbai",Powai,72.871303,19.115210,"Italian, South Indian, Beverages, Coastal",2905,Indian Rupees(Rs.),Yes,No,3,2.9,Orange,Average,44
+18000207,Royal Cantina,1,Ahmedabad,"160, Prahlad Nagar, Ahmedabad",Prahlad Nagar,72.605455,22.993346,"Ice Cream, Burger",570,Indian Rupees(Rs.),No,No,2,3.4,Orange,Average,258
+18000208,Bamboo Table,1,Chandigarh,"238, Elante Mall, Chandigarh",Elante Mall,76.813346,30.711006,"Coastal, Burger, Italian",275,Indian Rupees(Rs.),No,No,1,2.4,Red,Poor,397
+18000209,Pepper Brasserie,214,Abu Dhabi,"241, Corniche, Abu Dhabi",Corniche,54.353305,24.454810,"South Indian, Biryani",234,Emirati Diram(AED),No,No,2,4.4,Green,Very Good,418
+18000210,Bamboo Bar & Grill,1,Chennai,"43, Adyar, Chennai",Adyar,80.286169,13.087086,Fast Food,505,Indian Rupees(Rs.),No,Yes,1,4.5,Dark Green,Excellent,736
+18000211,Masala Hub,1,  chandigarh ,"61, Sector 35, Chandigarh",Sector 35,76.758290,30.700696,"Mughlai, South Indian",635,Indian Rupees(Rs.),No,Yes,2,2.9,Orange,Average,82
+18000212,Cedar Darbar,166,Doha,"152, The Pearl, Doha",The Pearl,51.497941,25.316275,"Lebanese, American",181,Qatari Rial(QR),No,No,2,3.4,Orange,Average,162
+18000213,Saffron Express,1,Chennai,"43, Nungambakkam, Chennai",Nungambakkam,80.292217,13.068666,"Coastal, Kebab, Seafood, Mithai",730,Indian Rupees(Rs.),No,No,2,2.7,Orange,Average,371
+18000214,Cardamom Grill,189,Cape Town,"274, Sea Point, Cape Town",Sea Point,18.455243,-33.898157,"Cafe, Mexican, Kebab, Street Food",912,Rand(R),Yes,No,3,4.0,Green,Very Good,870
+18000215,Mughal Cafe,1,Chennai,"17, Adyar, Chennai",Adyar,80.289353,13.089767,"Pizza, Bakery, Healthy Food",1185,Indian Rupees(Rs.),No,Yes,3,3.6,Yellow,Good,151
+18000216,Bistro Diner,1,Chandigarh,"148, Sector 35, Chandigarh",Sector 35,76.794815,30.725823,"Mediterranean, Bakery, Rajasthani, Biryani",330,Indian Rupees(Rs.),No,Yes,1,3.9,Yellow,Good,691
+18000217,Bistro Pantry,1,Ahmedabad,"29, Prahlad Nagar, Ahmedabad",Prahlad Nagar,72.547438,23.013004,"Ice Cream, Seafood, American",550,Indian Rupees(Rs.),No,No,2,2.6,Orange,Average,203
+18000218,Pepper Terrace,1,Mumbai,"236, Andheri West, Mumbai",Andheri West,72.906430,19.090744,"Chinese, Continental, Lebanese",3630,Indian Rupees(Rs.),Yes,Yes,4,4.9,Dark Green,Excellent,1005
+18000219,Green Hub,1,Jaipur,"147, Malviya Nagar, Jaipur",Malviya Nagar,75.784785,26.933398,"Rajasthani, American",1715,Indian Rupees(Rs.),Yes,Yes,3,4.6,Dark Green,Excellent,380
+18000220,Courtyard Brasserie,1,Ahmedabad,"269, Bodakdev, Ahmedabad",Bodakdev,72.584374,23.015513,"Cafe, Momos, Mughlai",560,Indian Rupees(Rs.),No,Yes,2,3.4,Orange,Average,297
+18000221,Veranda Palace,1,Chandigarh,"31, Elante Mall, Chandigarh",Elante Mall,76.787412,30.732507,Chinese,2135,Indian Rupees(Rs.),No,No,3,3.6,Yellow,Good,176
+18000222,Oak Bar & Grill,1,Mumbai,"299, Bandra West, Mumbai",Bandra West,72.889836,19.064843,"North Indian, Mexican",650,Indian Rupees(Rs.),No,Yes,1,3.0,Orange,Average,198
+18000223,Banyan Pavilion,1,Hyderabad,"50, Gachibowli, Hyderabad",Gachibowli,78.477040,17.413856,North Indian,1680,Indian Rupees(Rs.),Yes,No,3,4.0,Green,Very Good,401
+18000224,Silver Bakehouse SG,1,Ahmedabad,"113, SG Highway, Ahmedabad",SG Highway,72.598795,23.006989,"Mexican, Healthy Food",965,Indian Rupees(Rs.),Yes,Yes,2,3.5,Yellow,Good,78
+18000225,Masala Darbar,166,Doha,"260, The Pearl, Doha",The Pearl,51.493529,25.272246,"Bakery, Asian",239,Qatari Rial(QR),No,No,2,3.5,Yellow,Good,111
+18000226,Rustic Flame,1,Chennai,"162, Velachery, Chennai",Velachery,80.276897,13.068023,"Kebab, Rajasthani",1765,Indian Rupees(Rs.),Yes,Yes,3,4.3,Green,Very Good,946
+18000227,Courtyard Darbar,189,Cape Town,"29, Sea Point, Cape Town",Sea Point,18.433683,-33.947799,"Biryani, Kebab",545,Rand(R),Yes,No,2,0.0,White,Not Rated,2
+18000228,Cedar Bowl,1,Pune,"174, Kothrud, Pune",Kothrud,73.856983,18.503002,"Mexican, Momos, Chinese",605,Indian Rupees(Rs.),Yes,Yes,2,4.6,Dark Green,Excellent,1569
+18000229,Masala Kitchen,1,New Delhi,"142, Connaught Place, New Delhi",Connaught Place,77.226645,28.638869,"Ice Cream, Coastal, Rajasthani, Healthy Food",325,Indian Rupees(Rs.),Yes,No,1,0.0,White,Not Rated,2
+18000230,Ember Plate,1,Hyderabad,"240, Begumpet, Hyderabad",Begumpet,78.525210,17.360063,"Mughlai, Bakery",845,Indian Rupees(Rs.),No,Yes,2,2.8,Orange,Average,66
+18000231,Bistro Plate,214,Dubai,"43, Al Karama, Dubai",Al Karama,55.275901,25.240161,Coastal,149,Emirati Diram(AED),Yes,No,2,4.7,Dark Green,Excellent,1282
+18000232,Mughal Eatery,1,Bengaluru,"266, Jayanagar, Bengaluru",Jayanagar,77.562048,12.953342,Burger,1195,Indian Rupees(Rs.),No,No,2,3.9,Yellow,Good,643
+18000233,Royal Eatery,216,New York,"228, East Village, New York",East Village,-74.040148,40.744248,Burger,43,Dollar($),Yes,No,1,0.0,White,Not Rated,2
+18000234,Velvet Cantina,1,Chennai,"231, T. Nagar, Chennai",T. Nagar,80.253343,13.118164,North Indian,865,Indian Rupees(Rs.),No,Yes,2,4.4,Green,Very Good,1229
+18000235,Velvet Bakehouse,14,Sydney,"277, CBD, Sydney",CBD,151.195179,-33.871223,"Momos, Biryani, Rajasthani, Lebanese",83,Dollar($),No,Yes,2,3.8,Yellow,Good,66
+18000236,Rustic Social,1,New Delhi,"252, Connaught Place, New Delhi",Connaught Place,77.196102,28.616602,"American, North Indian",715,Indian Rupees(Rs.),No,Yes,2,2.8,Orange,Average,280
+18000237,Heritage Brasserie,1,Kolkata,"177, Esplanade, Kolkata",Esplanade,88.329039,22.573886,"Mediterranean, Pizza, Coastal",410,Indian Rupees(Rs.),No,Yes,1,3.3,Orange,Average,46
+18000238,Classic Lounge,1,New Delhi,"226, Greater Kailash, New Delhi",Greater Kailash,77.195258,28.574905,Seafood,950,Indian Rupees(Rs.),No,Yes,2,3.5,Yellow,Good,25
+18000239,Tandoor Cafe,1,Ahmedabad,"247, Navrangpura, Ahmedabad",Navrangpura,72.579651,23.025726,"South Indian, Mughlai, Kebab",1795,Indian Rupees(Rs.),Yes,No,3,2.5,Orange,Average,288
+18000240,Maple Kitchen,1,Noida,"63, Sector 18, Noida",Sector 18,77.351831,28.500610,"American, Fast Food, Burger",1775,Indian Rupees(Rs.),No,No,3,4.1,Green,Very Good,1078
+18000241,Cedar Express,14,Sydney,"152, Surry Hills, Sydney",Surry Hills,151.215761,-33.847320,"South Indian, Cafe",86,Dollar($),No,Yes,2,3.0,Orange,Average,15
+18000242,Masala Bowl,1,Pune,"87, Kothrud, Pune",Kothrud,73.868658,18.480880,Thai,710,Indian Rupees(Rs.),No,No,2,2.7,Orange,Average,409
+18000243,Terrace Darbar,1,Kolkata,"144, New Town, Kolkata",New Town,88.344879,22.584519,"Momos, South Indian",280,Indian Rupees(Rs.),No,Yes,1,2.2,Red,Poor,283
+18000244,Cardamom Cantina,1,Chennai,"66, Mylapore, Chennai",Mylapore,80.304739,13.090542,"Beverages, Street Food, Healthy Food, Biryani",260,Indian Rupees(Rs.),No,Yes,1,3.2,Orange,Average,302
+18000245,Maple Co.,1,Gurugram,"119, DLF Phase 4, Gurugram",DLF Phase 4,76.997620,28.455166,"Mediterranean, Asian",1090,Indian Rupees(Rs.),No,No,2,3.9,Yellow,Good,626
+18000246,Banyan Brasserie,1,Pune,"152, FC Road, Pune",FC Road,73.867793,18.543803,"Mexican, American, Mithai",275,Indian Rupees(Rs.),No,No,1,3.3,Orange,Average,263
+18000247,Saffron Courtyard,1,Noida,"104, Sector 62, Noida",Sector 62,77.364029,28.512519,"North Indian, Coastal, Healthy Food, Italian",2130,Indian Rupees(Rs.),No,Yes,3,2.5,Orange,Average,153
+18000248,Rustic Co.,1,Mumbai,"213, Juhu, Mumbai",Juhu,72.855038,19.100506,Mediterranean,605,Indian Rupees(Rs.),No,Yes,1,4.8,Dark Green,Excellent,166
+18000249,Classic Cafe,1,Jaipur,"112, Vaishali Nagar, Jaipur",Vaishali Nagar,75.763242,26.935106,"Kebab, Pizza, Coastal",240,Indian Rupees(Rs.),No,No,1,4.1,Green,Very Good,397
+18000250,Silver Social,1,Ahmedabad,"198, Prahlad Nagar, Ahmedabad",Prahlad Nagar,72.607909,23.034781,"Biryani, Healthy Food",510,Indian Rupees(Rs.),No,Yes,2,4.2,Green,Very Good,271
+18000251,Silk Hub,1,Pune,"164, FC Road, Pune",FC Road,73.892996,18.551819,"Beverages, Mexican",565,Indian Rupees(Rs.),No,No,2,3.2,Orange,Average,36
+18000252,Coastal Room,1,Chennai,"100, Adyar, Chennai",Adyar,80.270520,13.046732,Seafood,1100,Indian Rupees(Rs.),No,Yes,2,2.8,Orange,Average,147
+18000253,Olive Bar & Grill,1,Chandigarh,"121, Elante Mall, Chandigarh",Elante Mall,76.781155,30.744604,"Mithai, Coastal",1960,Indian Rupees(Rs.),No,No,3,3.1,Orange,Average,194
+18000254,Artisan Bakehouse,1,Bengaluru,"19, MG Road, Bengaluru",MG Road,77.572409,12.981196,Ice Cream,975,Indian Rupees(Rs.),No,No,2,3.8,Yellow,Good,626
+18000255,Nutmeg Bowl,1,Gurugram,"292, Sector 29, Gurugram",Sector 29,77.033073,28.473857,American,590,Indian Rupees(Rs.),No,Yes,1,3.3,Orange,Average,203
+18000256,Lotus Flame,1,Pune,"219, Baner, Pune",Baner,73.835905,18.498983,"Ice Cream, American",1455,Indian Rupees(Rs.),No,No,3,2.3,Red,Poor,143
+18000257,Oak Diner,1,Kolkata,"259, Salt Lake, Kolkata",Salt Lake,88.350828,22.574019,"Ice Cream, Coastal, Mithai",1440,Indian Rupees(Rs.),Yes,No,3,4.1,Green,Very Good,264
+18000258,Nutmeg Garden,14,Sydney,"205, Newtown, Sydney",Newtown,151.222526,-33.885926,Burger,64,Dollar($),No,Yes,2,3.7,Yellow,Good,151
+18000259,Ember Bakehouse Ballygunge,1,Kolkata,"79, Ballygunge, Kolkata",Ballygunge,88.386127,22.583400,"Continental, Seafood",885,Indian Rupees(Rs.),No,Yes,2,2.5,Orange,Average,19
+18000260,Bamboo Bowl,1,Mumbai,"61, Lower Parel, Mumbai",Lower Parel,72.860033,19.085369,"Asian, Desserts, Mexican",1810,Indian Rupees(Rs.),Yes,No,3,3.0,Orange,Average,100
+18000261,Harvest Palace,215,London,"41, Mayfair, London",Mayfair,-0.146434,51.520389,"Burger, Fast Food, Cafe",30,Pounds(£),Yes,No,1,4.0,Green,Very Good,574
+18000262,Silver Grill,1,Hyderabad,"161, Begumpet, Hyderabad",Begumpet,78.497090,17.353352,"Chinese, Bakery",285,Indian Rupees(Rs.),No,No,1,2.4,Red,Poor,227
+18000263,Pepper Plate,1,Pune,"127, Baner, Pune",Baner,73.874352,18.486485,"Ice Cream, Asian, Lebanese, Italian",1255,Indian Rupees(Rs.),Yes,Yes,3,3.5,Yellow,Good,200
+18000264,Ember Plate,189,Cape Town,"237, V&A Waterfront, Cape Town",V&A Waterfront,18.424928,-33.893873,"Kebab, Asian",481,Rand(R),No,No,2,2.5,Orange,Average,267
+18000265,Courtyard Cafe,1,Hyderabad,"104, Gachibowli, Hyderabad",Gachibowli,78.510608,17.387766,"Cafe, Mexican",970,Indian Rupees(Rs.),No,No,2,2.4,Red,Poor,34
+18000266,Saffron Brasserie,1,Gurugram,"258, Cyber Hub, Gurugram",Cyber Hub,77.007619,28.473615,"Beverages, Thai",2850,Indian Rupees(Rs.),Yes,No,4,3.5,Yellow,Good,105
+18000267,Olive Bowl,1,Noida,"59, Gardens Galleria, Noida",Gardens Galleria,77.425369,28.515257,Burger,2100,Indian Rupees(Rs.),Yes,No,3,4.1,Green,Very Good,545
+18000268,Classic Room,1,New Delhi,"198, Khan Market, New Delhi",Khan Market,77.190787,28.618083,Desserts,580,Indian Rupees(Rs.),No,Yes,1,3.4,Orange,Average,205
+18000269,Ginger Junction,1,Ahmedabad,"103, Bodakdev, Ahmedabad",Bodakdev,72.587269,22.984043,Thai,395,Indian Rupees(Rs.),No,Yes,1,2.6,Orange,Average,456
+18000270,Bistro Bowl,1,New Delhi,"163, Saket, New Delhi",Saket,77.233304,28.584171,"Mediterranean, Japanese, Desserts",845,Indian Rupees(Rs.),No,Yes,2,3.3,Orange,Average,149
+18000271,Bistro Lounge,1,Gurugram,"245, Cyber Hub, Gurugram",Cyber Hub,77.003889,28.419569,"Thai, Beverages, Momos",2205,Indian Rupees(Rs.),Yes,Yes,3,3.3,Orange,Average,421
+18000272,Banyan Express,1,Chandigarh,"124, Sector 26, Chandigarh",Sector 26,76.766859,30.737050,"Kebab, Burger, Desserts, Biryani",2150,Indian Rupees(Rs.),No,Yes,3,4.8,Dark Green,Excellent,175
+18000273,Courtyard Diner,1,Hyderabad,"15, Banjara Hills, Hyderabad",Banjara Hills,78.474284,17.379205,"Momos, Cafe",770,Indian Rupees(Rs.),No,Yes,2,4.3,Green,Very Good,2102
+18000274,Maple Hub,1,Gurugram,"171, Golf Course Road, Gurugram",Golf Course Road,77.040465,28.426603,"South Indian, American, Pizza",2435,Indian Rupees(Rs.),Yes,Yes,3,0.0,White,Not Rated,3
+18000275,Bamboo Eatery,216,New York,"234, East Village, New York",East Village,-74.041431,40.750765,"Lebanese, Bakery, Desserts",167,Dollar($),Yes,No,3,4.8,Dark Green,Excellent,1573
+18000276,Little Bar & Grill,216,New York,"261, Brooklyn, New York",Brooklyn,-73.996587,40.676366,Thai,108,Dollar($),Yes,No,3,2.9,Orange,Average,155
+18000277,Ginger Roastery,184,Singapore,"30, Tanjong Pagar, Singapore",Tanjong Pagar,103.859372,1.357344,Japanese,167,Dollar($),Yes,Yes,3,4.5,Dark Green,Excellent,662
+18000278,Blue Brasserie,1,Bengaluru,"226, Koramangala, Bengaluru",Koramangala,77.592620,12.960533,"Japanese, Cafe, Asian",2150,Indian Rupees(Rs.),No,Yes,3,2.2,Red,Poor,87
+18000279,Spice Courtyard,1,Ahmedabad,"174, Prahlad Nagar, Ahmedabad",Prahlad Nagar,72.600260,22.984139,"Bakery, Momos",600,Indian Rupees(Rs.),No,Yes,2,3.9,Yellow,Good,489
+18000280,Copper Cantina,1,Kolkata,"217, Esplanade, Kolkata",Esplanade,88.359666,22.560374,"Chinese, Beverages, Japanese",1450,Indian Rupees(Rs.),Yes,Yes,3,2.8,Orange,Average,350
+18000281,Golden Lounge,1,Gurugram,"14, Cyber Hub, Gurugram",Cyber Hub,77.030997,28.433853,"North Indian, Biryani, Cafe, Mithai",735,Indian Rupees(Rs.),No,Yes,2,4.2,Green,Very Good,469
+18000282,Heritage Express,1,Bengaluru,"172, MG Road, Bengaluru",MG Road,77.560955,12.948224,"Mughlai, Bakery",450,Indian Rupees(Rs.),No,No,1,4.1,Green,Very Good,177
+18000283,Urban Co.,214,Abu Dhabi,"144, Khalidiya, Abu Dhabi",Khalidiya,54.372405,24.486382,"Street Food, Continental, Mediterranean",132,Emirati Diram(AED),No,Yes,2,2.5,Orange,Average,295
+18000284,Artisan Pavilion,166,Doha,"177, Souq Waqif, Doha",Souq Waqif,51.508516,25.306674,"Italian, Bakery, American, Coastal",366,Qatari Rial(QR),Yes,No,3,4.5,Dark Green,Excellent,717
+18000285,Ember Lounge,14,Sydney,"19, Surry Hills, Sydney",Surry Hills,151.245144,-33.839635,"Biryani, Momos",143,Dollar($),No,Yes,3,4.0,Green,Very Good,382
+18000286,Banyan Bistro,184,Singapore,"277, Orchard Road, Singapore",Orchard Road,103.791917,1.329839,Kebab,77,Dollar($),No,No,2,4.6,Dark Green,Excellent,1482
+18000287,Golden Bistro,1,Chandigarh,"17, Sector 35, Chandigarh",Sector 35,76.761411,30.695130,South Indian,295,Indian Rupees(Rs.),No,No,1,3.8,Yellow,Good,101
+18000288,Cardamom Plate,14,Sydney,"231, CBD, Sydney",CBD,151.176420,-33.846229,"Burger, Fast Food",43,Dollar($),No,Yes,1,4.0,Green,Very Good,1053
+18000289,Cardamom Bakehouse,1,Mumbai,"84, Bandra West, Mumbai",Bandra West,72.862978,19.057673,"Pizza, Thai, Japanese, Fast Food",1175,Indian Rupees(Rs.),No,No,2,4.3,Green,Very Good,1815
+18000290,Banyan Cafe,1,Noida,"191, Sector 62, Noida",Sector 62,77.378479,28.557436,"Mughlai, Healthy Food, Continental, Biryani",1095,Indian Rupees(Rs.),No,Yes,2,4.6,Dark Green,Excellent,611
+18000291,Masala Garden,1,Hyderabad,"102, Banjara Hills, Hyderabad",Banjara Hills,78.480728,17.405341,Pizza,645,Indian Rupees(Rs.),No,No,2,3.0,Orange,Average,413
+18000292,Heritage Eatery,1,Noida,"98, Sector 62, Noida",Sector 62,77.384025,28.534704,"Healthy Food, Asian, Rajasthani, American",935,Indian Rupees(Rs.),No,Yes,2,2.7,Orange,Average,125
+18000293,Cardamom Bistro,1,Ahmedabad,"211, Navrangpura, Ahmedabad",Navrangpura,72.553660,23.044903,"Chinese, Bakery, Mexican",625,Indian Rupees(Rs.),No,Yes,2,2.5,Orange,Average,247
+18000294,Spice Bistro,1,Jaipur,"113, C-Scheme, Jaipur",C-Scheme,75.783406,26.907143,American,1640,Indian Rupees(Rs.),No,Yes,3,4.7,Dark Green,Excellent,1960
+18000295,Bamboo Eatery,1,Jaipur,"55, C-Scheme, Jaipur",C-Scheme,75.752158,26.913579,"Momos, Chinese, Italian",435,Indian Rupees(Rs.),No,No,1,3.4,Orange,Average,78
+18000296,Silk Plate,1,Jaipur,"282, Vaishali Nagar, Jaipur",Vaishali Nagar,75.825693,26.948637,"Momos, Beverages, Rajasthani",620,Indian Rupees(Rs.),No,Yes,2,2.8,Orange,Average,216
+18000297,Velvet Eatery,1,Pune,"64, FC Road, Pune",FC Road,73.843337,18.551553,"Street Food, Mexican, Chinese",780,Indian Rupees(Rs.),No,No,2,4.3,Green,Very Good,1050
+18000298,Courtyard Darbar,1,Ahmedabad,"276, Navrangpura, Ahmedabad",Navrangpura,72.586605,23.026192,Ice Cream,970,Indian Rupees(Rs.),No,No,2,3.1,Orange,Average,110
+18000299,Veranda Cafe,1,New Delhi,"264, Rajouri Garden, New Delhi",Rajouri Garden,77.244756,28.621457,"Fast Food, Momos, Chinese",305,Indian Rupees(Rs.),No,Yes,1,4.9,Dark Green,Excellent,931
+18000300,Modern Pantry,1,Bengaluru,"137, Indiranagar, Bengaluru",Indiranagar,77.616949,12.954158,"Seafood, Lebanese, Burger",850,Indian Rupees(Rs.),Yes,No,2,3.1,Orange,Average,204
+18000301,Urban Eatery,1,Pune,"260, Koregaon Park, Pune",Koregaon Park,73.843096,18.490718,Italian,330,Indian Rupees(Rs.),No,Yes,1,2.7,Orange,Average,327
+18000302,Cardamom Junction,1,Mumbai,"276, Lower Parel, Mumbai",Lower Parel,72.868655,19.102907,"Healthy Food, Asian, Bakery, Mithai",1155,Indian Rupees(Rs.),No,No,2,4.8,Dark Green,Excellent,1348
+18000303,Saffron Lounge,1,Noida,"154, Sector 62, Noida",Sector 62,77.406002,28.526444,"Street Food, Mithai",945,Indian Rupees(Rs.),No,Yes,2,3.0,Orange,Average,416
+18000304,Oak Bistro,1,Pune,"52, Koregaon Park, Pune",Koregaon Park,73.887504,18.486575,"Fast Food, South Indian, Cafe",400,Indian Rupees(Rs.),No,No,1,2.4,Red,Poor,432
+18000305,Maple Pantry,1,Kolkata,"205, Esplanade, Kolkata",Esplanade,88.368393,22.610411,Street Food,865,Indian Rupees(Rs.),Yes,No,2,2.7,Orange,Average,143
+18000306,Terrace Junction,1,Noida,"230, Gardens Galleria, Noida",Gardens Galleria,77.361804,28.525028,"Momos, Asian",600,Indian Rupees(Rs.),No,Yes,2,0.0,White,Not Rated,1
+18000307,Silver Cafe,1,Chennai,"148, T. Nagar, Chennai",T. Nagar,80.244985,13.112121,"Kebab, American, Beverages",435,Indian Rupees(Rs.),No,No,1,3.5,Yellow,Good,159
+18000308,Bamboo Pavilion,1,Ahmedabad,"248, SG Highway, Ahmedabad",SG Highway,72.556357,23.024488,"Desserts, Kebab, Bakery",1505,Indian Rupees(Rs.),Yes,No,3,2.2,Red,Poor,229
+18000309,Blue Lounge,1,Jaipur,"121, Vaishali Nagar, Jaipur",Vaishali Nagar,75.751201,26.943748,"Healthy Food, Japanese",550,Indian Rupees(Rs.),No,No,2,4.0,Green,Very Good,340
+18000310,Courtyard Social,214,Abu Dhabi,"208, Yas Island, Abu Dhabi",Yas Island,54.399661,24.437544,"Beverages, Italian",274,Emirati Diram(AED),No,No,3,2.7,Orange,Average,298
+18000311,Bamboo Pantry,1,Bengaluru,"144, MG Road, Bengaluru",MG Road,77.570632,12.979171,Mughlai,1105,Indian Rupees(Rs.),No,No,2,3.8,Yellow,Good,411
+18000312,Royal Bar & Grill,1,Ahmedabad,"78, Bodakdev, Ahmedabad",Bodakdev,72.573089,23.040291,Asian,965,Indian Rupees(Rs.),No,No,2,3.4,Orange,Average,310
+18000313,Cardamom Bakehouse,1,New Delhi,"285, Greater Kailash, New Delhi",Greater Kailash,77.175129,28.574833,Street Food,410,Indian Rupees(Rs.),No,yes ,1,4.9,Dark Green,Excellent,602
+18000314,Lotus Roastery,1,Jaipur,"85, Malviya Nagar, Jaipur",Malviya Nagar,75.825059,26.900100,"Ice Cream, Mughlai",375,Indian Rupees(Rs.),No,No,1,2.6,Orange,Average,380
+18000315,Modern Junction,1,New Delhi,"10, Saket, New Delhi",Saket,77.238702,28.649128,"American, Pizza, Thai",1015,Indian Rupees(Rs.),No,Yes,2,4.6,Dark Green,Excellent,910
+18000316,Urban Co.,1,Gurugram,"204, Golf Course Road, Gurugram",Golf Course Road,77.007342,28.467267,"Mediterranean, South Indian, Italian",1320,Indian Rupees(Rs.),No,Yes,2,0.0,White,Not Rated,1
+18000317,Copper Express,1,New Delhi,"256, Khan Market, New Delhi",Khan Market,77.201534,28.653581,"Japanese, Thai, American",495,Indian Rupees(Rs.),Yes,Yes,1,0.0,White,Not Rated,0
+18000318,Cardamom Express,1,Kolkata,"197, Esplanade, Kolkata",Esplanade,88.368309,22.609291,"Bakery, Pizza, Healthy Food",240,Indian Rupees(Rs.),No,No,1,4.3,Green,Very Good,252
+18000319,Blue Kitchen,214,Abu Dhabi,"224, Corniche, Abu Dhabi",Corniche,54.365975,24.469460,"Biryani, Continental",212,Emirati Diram(AED),No,No,2,4.8,Dark Green,Excellent,1196
+18000320,Modern Room,1,Ahmedabad,"207, Bodakdev, Ahmedabad",Bodakdev,72.588888,22.986253,Italian,2710,Indian Rupees(Rs.),Yes,No,4,3.8,Yellow,Good,1060
+18000321,Silver Flame,1,Hyderabad,"63, Gachibowli, Hyderabad",Gachibowli,78.477274,17.368335,"Momos, Italian, Burger",605,Indian Rupees(Rs.),Yes,Yes,2,2.5,Orange,Average,28
+18000322,Artisan Eatery,1,Noida,"10, Sector 18, Noida",Sector 18,77.368036,28.550736,"Cafe, Italian, Street Food",1650,Indian Rupees(Rs.),Yes,Yes,3,3.0,Orange,Average,332
+18000323,Cardamom Darbar,1,Ahmedabad,"248, SG Highway, Ahmedabad",SG Highway,72.557367,23.055001,Fast Food,1600,Indian Rupees(Rs.),Yes,No,3,2.8,Orange,Average,308
+18000324,Golden Bar & Grill,166,Doha,"188, Souq Waqif, Doha",Souq Waqif,51.567040,25.289151,"Continental, Cafe",396,Qatari Rial(QR),Yes,No,3,2.7,Orange,Average,351
+18000325,Coastal Bowl,1,Bengaluru,"72, MG Road, Bengaluru",MG Road,77.603450,12.994623,Cafe,1935,Indian Rupees(Rs.),Yes,Yes,3,4.2,Green,Very Good,1126
+18000326,Silk Social,1,Gurugram,"192, Cyber Hub, Gurugram",Cyber Hub,77.035639,28.444448,Ice Cream,920,Indian Rupees(Rs.),Yes,Yes,2,0.0,White,Not Rated,0
+18000327,Courtyard Brasserie,1,Bengaluru,"244, Koramangala, Bengaluru",Koramangala,77.596828,12.962258,"Ice Cream, Lebanese, Mexican",2140,Indian Rupees(Rs.),No,No,3,0.0,White,Not Rated,1
+18000328,Nutmeg Diner,1,Noida,"146, Sector 104, Noida",Sector 104,77.385348,28.569235,"Biryani, Burger, North Indian",760,Indian Rupees(Rs.),No,Yes,2,3.6,Yellow,Good,155
+18000329,Pepper Courtyard,1,Bengaluru,"58, Koramangala, Bengaluru",Koramangala,77.562558,12.964157,"Coastal, South Indian, Mexican",5095,Indian Rupees(Rs.),No,No,4,3.8,Yellow,Good,57
+18000330,Cedar Garden,1,Mumbai,"242, Fort, Mumbai",Fort,72.840731,19.087086,"Bakery, Cafe",1520,Indian Rupees(Rs.),Yes,Yes,2,2.7,Orange,Average,52
+18000331,Crimson Social,1,Chennai,"151, Nungambakkam, Chennai",Nungambakkam,80.272870,13.095771,Italian,560,Indian Rupees(Rs.),No,Yes,2,3.8,Yellow,Good,35
+18000332,Blue Bar & Grill,1,Ahmedabad,"248, SG Highway, Ahmedabad",SG Highway,72.587981,23.003820,"Cafe, Mexican, North Indian, Ice Cream",920,Indian Rupees(Rs.),No,Yes,2,2.4,Red,Poor,155
+18000333,Silver Pavilion,1,Chennai,"218, Nungambakkam, Chennai",Nungambakkam,80.287417,13.057236,Bakery,870,Indian Rupees(Rs.),Yes,No,2,4.1,Green,Very Good,656
+18000334,Pepper Pantry,1,Chandigarh,"112, Sector 26, Chandigarh",Sector 26,76.803820,30.724619,"Fast Food, Ice Cream",1770,Indian Rupees(Rs.),Yes,No,3,4.7,Dark Green,Excellent,838
+18000335,Heritage Room,1,Chennai,"138, Anna Nagar, Chennai",Anna Nagar,80.276212,13.089448,"Ice Cream, Healthy Food, North Indian",490,Indian Rupees(Rs.),No,No,1,3.1,Orange,Average,298
+18000336,Maple Express,1,Gurugram,"187, Cyber Hub, Gurugram",Cyber Hub,77.034601,28.460899,"Continental, Asian, Momos",960,Indian Rupees(Rs.),No,No,2,3.7,Yellow,Good,274
+18000337,Veranda Eatery,1,Jaipur,"257, Malviya Nagar, Jaipur",Malviya Nagar,75.778604,26.896368,"American, Seafood, South Indian",420,Indian Rupees(Rs.),No,Yes,1,4.2,Green,Very Good,475
+18000338,Velvet Diner,1,Hyderabad,"124, Banjara Hills, Hyderabad",Banjara Hills,78.473917,17.394892,Desserts,2145,Indian Rupees(Rs.),Yes,No,3,3.5,Yellow,Good,85
+18000339,Ginger Social,1,New Delhi,"59, Greater Kailash, New Delhi",Greater Kailash,77.202088,28.603719,Mediterranean,770,Indian Rupees(Rs.),No,No,2,2.9,Orange,Average,416
+18000340,Ember Hub,1,Gurugram,"238, DLF Phase 4, Gurugram",DLF Phase 4,76.997349,28.496977,"Chinese, Japanese, Coastal",1830,Indian Rupees(Rs.),Yes,Yes,3,3.6,Yellow,Good,161
+18000341,Copper Eatery,189,Cape Town,"135, Sea Point, Cape Town",Sea Point,18.454800,-33.895126,"Continental, Seafood",471,Rand(R),No,No,2,3.2,Orange,Average,368
+18000342,Heritage Flame,1,New Delhi,"56, Saket, New Delhi",Saket,77.205573,28.622317,Asian,495,Indian Rupees(Rs.),No,Yes,1,4.5,Dark Green,Excellent,917
+18000343,Urban Room,1,Noida,"259, Gardens Galleria, Noida",Gardens Galleria,77.418248,28.567005,"Beverages, Biryani, North Indian",2195,Indian Rupees(Rs.),Yes,No,3,4.5,Dark Green,Excellent,81
+18000344,Cardamom Darbar,214,Abu Dhabi,"98, Khalidiya, Abu Dhabi",Khalidiya,54.405974,24.416000,Momos,472,Emirati Diram(AED),No,Yes,3,2.3,Red,Poor,96
+18000345,Ember Bar & Grill,1,Gurugram,"252, Sector 29, Gurugram",Sector 29,77.027507,28.453650,"Pizza, Kebab, Mexican",775,Indian Rupees(Rs.),Yes,No,2,4.6,Dark Green,Excellent,1970
+18000346,Banyan Darbar,1,Chennai,"65, Anna Nagar, Chennai",Anna Nagar,80.264811,13.102975,"Seafood, Chinese, Healthy Food",875,Indian Rupees(Rs.),No,Yes,2,3.8,Yellow,Good,561
+18000347,Silk Junction,1,Kolkata,"121, Ballygunge, Kolkata",Ballygunge,88.379843,22.594906,"Mexican, Japanese, Lebanese",330,Indian Rupees(Rs.),No,Yes,1,2.3,Red,Poor,11
+18000348,Artisan Courtyard,1,Ahmedabad,"65, SG Highway, Ahmedabad",SG Highway,72.595210,23.007688,Mexican,3210,Indian Rupees(Rs.),Yes,No,4,4.3,Green,Very Good,1430
+18000349,Cardamom Palace,1,Hyderabad,"100, Madhapur, Hyderabad",Madhapur,78.454800,17.417614,"Cafe, Asian",3755,Indian Rupees(Rs.),No,No,4,3.5,Yellow,Good,49
+18000350,Silk Cantina,184,Singapore,"258, Tanjong Pagar, Singapore",Tanjong Pagar,103.807612,1.324582,"Seafood, Italian, Pizza",104,Dollar($),No,Yes,2,3.7,Yellow,Good,436
+18000351,Little Pavilion,1,Kolkata,"266, Park Street, Kolkata",Park Street,88.384732,22.537954,"Kebab, Bakery, Asian",780,Indian Rupees(Rs.),No,No,2,4.3,Green,Very Good,565
+18000352,Veranda House,1,Pune,"24, Shivaji Nagar, Pune",Shivaji Nagar,73.872919,18.498236,"Mithai, Beverages",580,Indian Rupees(Rs.),No,No,2,2.6,Orange,Average,214
+18000353,Crimson Lounge,184,Singapore,"273, Clarke Quay, Singapore",Clarke Quay,103.845281,1.374707,"Chinese, Continental, Biryani",148,Dollar($),Yes,No,3,3.9,Yellow,Good,109
+18000354,Oak Kitchen,216,New York,"197, Manhattan, New York",Manhattan,-74.019975,40.684028,"Bakery, Ice Cream, Momos, Continental",92,Dollar($),No,Yes,2,3.4,Orange,Average,321
+18000355,Classic Hub,216,New York,"58, Manhattan, New York",Manhattan,-73.999443,40.708982,"Thai, Biryani, Momos, Bakery",76,Dollar($),No,No,2,2.2,Red,Poor,138
+18000356,Olive Table,1,Mumbai,"87, Lower Parel, Mumbai",Lower Parel,72.867294,19.064461,"Italian, Ice Cream, American",535,Indian Rupees(Rs.),Yes,No,1,4.1,Green,Very Good,882
+18000357,Bamboo Roastery,184,Singapore,"23, Clarke Quay, Singapore",Clarke Quay,103.858626,1.369951,"Rajasthani, Italian, Continental",29,Dollar($),Yes,No,1,3.5,Yellow,Good,388
+18000358,Silver Pavilion,1,Kolkata,"67, Ballygunge, Kolkata",Ballygunge,88.342748,22.612538,"Street Food, Pizza, Lebanese",270,Indian Rupees(Rs.),No,No,1,2.4,Red,Poor,196
+18000359,Golden Palace,1,Ahmedabad,"223, Bodakdev, Ahmedabad",Bodakdev,72.601682,22.996494,"Asian, Pizza",1345,Indian Rupees(Rs.),Yes,Yes,3,3.8,Yellow,Good,232
+18000360,Classic Lounge,1,Noida,"32, Sector 62, Noida",Sector 62,77.425122,28.518130,Seafood,1255,Indian Rupees(Rs.),Yes,No,3,2.9,Orange,Average,23
+18000361,Olive Roastery,1,Hyderabad,"173, Banjara Hills, Hyderabad",Banjara Hills,78.496754,17.345480,"Thai, Lebanese, Cafe",1645,Indian Rupees(Rs.),Yes,Yes,3,0.0,White,Not Rated,0
+18000362,Golden Diner,1,Mumbai,"14, Lower Parel, Mumbai",Lower Parel,72.899430,19.097567,Lebanese,1735,Indian Rupees(Rs.),Yes,No,3,2.4,Red,Poor,153
+18000363,Silver Co.,189,Cape Town,"186, Camps Bay, Cape Town",Camps Bay,18.390850,-33.939580,"Mithai, Healthy Food, Kebab, Cafe",483,Rand(R),No,No,2,3.7,Yellow,Good,121
+18000364,Velvet Junction,1,Pune,"157, FC Road, Pune",FC Road,73.882254,18.556061,Mexican,485,Indian Rupees(Rs.),No,No,1,4.8,Dark Green,Excellent,1465
+18000365,Spice Flame,1,Chennai,"97, T. Nagar, Chennai",T. Nagar,80.239776,13.116672,"Biryani, Mughlai, Street Food",865,Indian Rupees(Rs.),Yes,Yes,2,2.9,Orange,Average,289
+18000366,Veranda Bowl,1,Kolkata,"259, Ballygunge, Kolkata",Ballygunge,88.352149,22.549446,Momos,825,Indian Rupees(Rs.),No,Yes,2,2.3,Red,Poor,415
+18000367,Coastal Darbar,214,Abu Dhabi,"193, Yas Island, Abu Dhabi",Yas Island,54.394523,24.420435,"Chinese, Healthy Food",113,Emirati Diram(AED),Yes,No,1,4.3,Green,Very Good,241
+18000368,Cedar Table,1,Hyderabad,"124, Secunderabad, Hyderabad",Secunderabad,78.482784,17.376420,"American, Healthy Food, Momos, South Indian",840,Indian Rupees(Rs.),Yes,Yes,2,4.3,Green,Very Good,1157
+18000369,Silk Room,166,Doha,"49, The Pearl, Doha",The Pearl,51.508194,25.284615,Chinese,73,Qatari Rial(QR),No,Yes,1,3.5,Yellow,Good,136
+18000370,Nutmeg Room,1,Gurugram,"63, Sector 29, Gurugram",Sector 29,77.062219,28.455118,"Kebab, North Indian, Mediterranean",460,Indian Rupees(Rs.),No,No,1,4.0,Green,Very Good,810
+18000371,Velvet Express,1,New Delhi,"127, Rajouri Garden, New Delhi",Rajouri Garden,77.221620,28.610592,"Mughlai, Beverages",500,Indian Rupees(Rs.),No,Yes,1,3.7,Yellow,Good,352
+18000372,Coastal Hub,1,Jaipur,"221, MI Road, Jaipur",MI Road,75.794741,26.949541,Thai,905,Indian Rupees(Rs.),No,Yes,2,4.3,Green,Very Good,1024
+18000373,Veranda Lounge,184,Singapore,"215, Orchard Road, Singapore",Orchard Road,103.812627,1.371796,"Burger, Lebanese, Mediterranean",65,Dollar($),No,Yes,2,2.6,Orange,Average,408
+18000374,Olive Grill,1,New Delhi,"206, Saket, New Delhi",Saket,77.207733,28.588046,"Ice Cream, Healthy Food",400,Indian Rupees(Rs.),No,No,1,2.6,Orange,Average,87
+18000375,Velvet House,1,Noida,"265, Sector 104, Noida",Sector 104,77.377366,28.566089,"Cafe, Chinese, American, Lebanese",710,Indian Rupees(Rs.),Yes,Yes,2,3.6,Yellow,Good,168
+18000376,Coastal Pantry,1,New Delhi,"273, Saket, New Delhi",Saket,77.206771,28.598493,"Momos, Healthy Food",415,Indian Rupees(Rs.),No,Yes,1,3.3,Orange,Average,447
+18000377,Grand Pavilion,14,Sydney,"76, Surry Hills, Sydney",Surry Hills,151.216750,-33.846871,"Kebab, Burger",36,Dollar($),No,No,1,3.6,Yellow,Good,202
+18000378,Urban Bowl,166,Doha,"237, The Pearl, Doha",The Pearl,51.514748,25.267521,Seafood,246,Qatari Rial(QR),No,No,2,2.8,Orange,Average,104
+18000379,Cardamom Co.,216,New York,"295, Midtown, New York",Midtown,-74.029350,40.711031,North Indian,174,Dollar($),Yes,No,3,3.1,Orange,Average,448
+18000380,Spice Grill,1,Pune,"18, Koregaon Park, Pune",Koregaon Park,73.881190,18.504932,"Chinese, Continental",685,Indian Rupees(Rs.),Yes,No,2,3.4,Orange,Average,66
+18000381,Spice Plate,1,Mumbai,"244, Fort, Mumbai",Fort,72.903563,19.052911,"Mughlai, Fast Food",2730,Indian Rupees(Rs.),No,Yes,3,3.3,Orange,Average,102
+18000382,Courtyard Garden,1,Noida,"209, Sector 104, Noida",Sector 104,77.427393,28.559428,Pizza,2095,Indian Rupees(Rs.),No,Yes,3,2.8,Orange,Average,409
+18000383,Masala Express,214,Abu Dhabi,"248, Al Maryah Island, Abu Dhabi",Al Maryah Island,54.397018,24.438024,Ice Cream,118,Emirati Diram(AED),No,No,1,2.4,Red,Poor,256
+18000384,Heritage Cantina,1,Bengaluru,"26, HSR Layout, Bengaluru",HSR Layout,77.561452,12.942306,Pizza,2410,Indian Rupees(Rs.),Yes,No,3,4.8,Dark Green,Excellent,1079
+18000385,Golden Cantina,1,Pune,"103, Viman Nagar, Pune",Viman Nagar,73.849158,18.529225,"Momos, Cafe, American",355,Indian Rupees(Rs.),Yes,Yes,1,4.2,Green,Very Good,1137
+18000386,Bamboo Hub,1,Ahmedabad,"185, Bodakdev, Ahmedabad",Bodakdev,72.534714,23.033642,"Lebanese, Asian",830,Indian Rupees(Rs.),No,No,2,4.6,Dark Green,Excellent,693
+18000387,Rustic Co.,1,Bengaluru,"56, Koramangala, Bengaluru",Koramangala,77.587606,12.965817,Mithai,1490,Indian Rupees(Rs.),Yes,Yes,3,2.3,Red,Poor,280
+18000388,Green Room,1,Hyderabad,"102, Madhapur, Hyderabad",Madhapur,78.448649,17.397211,"Coastal, North Indian",765,Indian Rupees(Rs.),No,Yes,2,3.8,Yellow,Good,685
+18000389,Urban Cantina,1,Bengaluru,"100, Indiranagar, Bengaluru",Indiranagar,77.613762,13.010879,Beverages,1145,Indian Rupees(Rs.),No,Yes,2,4.8,Dark Green,Excellent,750
+18000390,Royal Social,1,Bengaluru,"73, Indiranagar, Bengaluru",Indiranagar,77.563987,12.984253,"Pizza, Healthy Food",900,Indian Rupees(Rs.),No,No,2,3.3,Orange,Average,178
+18000391,Olive Palace,1,Ahmedabad,"157, Navrangpura, Ahmedabad",Navrangpura,72.560351,23.001422,Ice Cream,1485,Indian Rupees(Rs.),Yes,Yes,3,3.3,Orange,Average,44
+18000392,Modern Cantina,1,Bengaluru,"277, Malleshwaram, Bengaluru",Malleshwaram,77.622273,13.005272,"Rajasthani, Biryani",2525,Indian Rupees(Rs.),No,No,3,2.8,Orange,Average,323
+18000393,Cedar Express,1,Chennai,"249, Nungambakkam, Chennai",Nungambakkam,80.294063,13.073133,Rajasthani,1005,Indian Rupees(Rs.),No,Yes,2,2.5,Orange,Average,71
+18000394,Copper Cantina,1,New Delhi,"124, Rajouri Garden, New Delhi",Rajouri Garden,77.194813,28.648765,"Cafe, Seafood",1505,Indian Rupees(Rs.),No,Yes,3,3.2,Orange,Average,20
+18000395,Little Cantina,1,Ahmedabad,"58, Bodakdev, Ahmedabad",Bodakdev,72.573307,22.990797,"North Indian, Mexican, Lebanese",420,Indian Rupees(Rs.),No,No,1,2.6,Orange,Average,73
+18000396,Banyan Lounge,1,Chennai,"242, Velachery, Chennai",Velachery,80.302771,13.044539,Italian,1030,Indian Rupees(Rs.),No,No,2,3.7,Yellow,Good,182
+18000397,Modern Plate,189,Cape Town,"87, Camps Bay, Cape Town",Camps Bay,18.410562,-33.963855,Momos,395,Rand(R),Yes,No,2,3.1,Orange,Average,189
+18000398,Green Room,1,Jaipur,"113, Malviya Nagar, Jaipur",Malviya Nagar,75.782179,26.940783,"Thai, American",335,Indian Rupees(Rs.),No,Yes,1,3.9,Yellow,Good,689
+18000399,Silver Diner,1,Chennai,"277, Velachery, Chennai",Velachery,80.288395,13.084376,Japanese,315,Indian Rupees(Rs.),Yes,Yes,1,3.2,Orange,Average,348
+18000400,Banyan Flame,1,Hyderabad,"103, Secunderabad, Hyderabad",Secunderabad,78.497084,17.364490,"Mughlai, Pizza",445,Indian Rupees(Rs.),Yes,Yes,1,4.7,Dark Green,Excellent,407
+18000401,Bistro House,1,Ahmedabad,"222, Navrangpura, Ahmedabad",Navrangpura,72.566830,23.049209,"Cafe, Mughlai",385,Indian Rupees(Rs.),No,No,1,3.0,Orange,Average,172
+18000402,Classic Eatery,1,Ahmedabad,"268, Prahlad Nagar, Ahmedabad",Prahlad Nagar,72.584355,23.059869,Pizza,435,Indian Rupees(Rs.),No,No,1,2.3,Red,Poor,289
+18000403,Golden Flame,1,Noida,"132, Sector 62, Noida",Sector 62,77.360266,28.525457,Street Food,1750,Indian Rupees(Rs.),No,No,3,3.4,Orange,Average,427
+18000404,Golden Grill,189,Cape Town,"182, V&A Waterfront, Cape Town",V&A Waterfront,18.387739,-33.917154,Japanese,172,Rand(R),No,No,1,3.7,Yellow,Good,394
+18000405,Masala Flame,1,Mumbai,"70, Andheri West, Mumbai",Andheri West,72.860419,19.068146,"Thai, Ice Cream, Biryani",5910,Indian Rupees(Rs.),Yes,Yes,4,3.7,Yellow,Good,465
+18000406,Olive Kitchen,14,Sydney,"154, Surry Hills, Sydney",Surry Hills,151.184811,-33.835920,"Cafe, Seafood",45,Dollar($),No,Yes,1,3.7,Yellow,Good,162
+18000407,Maple Table,1,Hyderabad,"241, Begumpet, Hyderabad",Begumpet,78.463276,17.359648,Burger,890,Indian Rupees(Rs.),No,No,2,3.2,Orange,Average,244
+18000408,Grand Hub,1,Mumbai,"108, Colaba, Mumbai",Colaba,72.856224,19.111613,"Japanese, Seafood, Desserts",680,Indian Rupees(Rs.),No,Yes,1,2.3,Red,Poor,208
+18000409,Blue Brasserie,1,Hyderabad,"298, Banjara Hills, Hyderabad",Banjara Hills,78.452068,17.400827,"Lebanese, Kebab, Rajasthani",955,Indian Rupees(Rs.),No,Yes,2,2.6,Orange,Average,238
+18000410,Blue Pavilion,215,London,"257, Shoreditch, London",Shoreditch,-0.132814,51.468984,"Burger, Asian, Japanese",26,Pounds(£),No,No,1,2.3,Red,Poor,97
+18000411,Velvet Bistro,215,London,"72, Soho, London",Soho,-0.167351,51.540299,"Seafood, South Indian",104,Pounds(£),No,No,3,2.5,Orange,Average,229
+18000412,Maple Terrace,1,Gurugram,"286, Golf Course Road, Gurugram",Golf Course Road,77.015430,28.459744,"Cafe, Ice Cream",365,Indian Rupees(Rs.),No,Yes,1,4.1,Green,Very Good,974
+18000413,Silver Room,184,Singapore,"43, Marina Bay, Singapore",Marina Bay,103.830008,1.372899,"North Indian, Japanese",114,Dollar($),No,Yes,2,4.0,Green,Very Good,906
+18000414,Saffron Terrace,1,Jaipur,"110, Vaishali Nagar, Jaipur",Vaishali Nagar,75.778869,26.912088,"Thai, American",360,Indian Rupees(Rs.),No,Yes,1,3.0,Orange,Average,357
+18000415,Grand Courtyard,1,Bengaluru,"50, HSR Layout, Bengaluru",HSR Layout,77.557391,12.997044,"Chinese, Japanese",530,Indian Rupees(Rs.),Yes,No,1,4.3,Green,Very Good,990
+18000416,Spice Garden,1,Noida,"135, Sector 104, Noida",Sector 104,77.407394,28.572467,"North Indian, Momos, Chinese",840,Indian Rupees(Rs.),No,No,2,4.7,Dark Green,Excellent,767
+18000417,Crimson Bistro,1,Chennai,"146, T. Nagar, Chennai",T. Nagar,80.239482,13.121095,"Healthy Food, Rajasthani, Cafe",670,Indian Rupees(Rs.),No,Yes,2,2.3,Red,Poor,119
+18000418,Tandoor Plate,1,New Delhi,"32, Khan Market, New Delhi",Khan Market,77.241528,28.630200,"Beverages, Continental",1055,Indian Rupees(Rs.),No,Yes,2,3.3,Orange,Average,380
+18000419,Green Terrace,189,Cape Town,"201, Camps Bay, Cape Town",Camps Bay,18.446548,-33.919716,"Asian, Kebab",974,Rand(R),Yes,No,3,3.0,Orange,Average,14
+18000420,Oak Brasserie,1,Noida,"238, Sector 62, Noida",Sector 62,77.408242,28.500224,"Kebab, South Indian, Italian",520,Indian Rupees(Rs.),Yes,No,1,4.8,Dark Green,Excellent,1874
+18000421,Rustic Courtyard,1,Kolkata,"242, Esplanade, Kolkata",Esplanade,88.400608,22.536971,"Asian, Beverages",610,Indian Rupees(Rs.),No,No,2,3.9,Yellow,Good,739
+18000422,Lotus Plate Vaishali,1,Jaipur,"120, Vaishali Nagar, Jaipur",Vaishali Nagar,75.754775,26.881117,"Cafe, Thai",615,Indian Rupees(Rs.),Yes,Yes,2,3.7,Yellow,Good,105
+18000423,Olive Table,1,Chennai,"175, T. Nagar, Chennai",T. Nagar,80.269563,13.115609,"Biryani, Thai, Kebab",935,Indian Rupees(Rs.),No,Yes,2,4.4,Green,Very Good,1231
+18000424,Bamboo Room,1,Chandigarh,"226, Sector 17, Chandigarh",Sector 17,76.754051,30.746558,Biryani,2175,Indian Rupees(Rs.),No,Yes,3,3.2,Orange,Average,98
+18000425,Silver Kitchen,1,Hyderabad,"241, Banjara Hills, Hyderabad",Banjara Hills,78.514355,17.355584,"Mexican, American, Coastal",385,Indian Rupees(Rs.),No,No,1,3.5,Yellow,Good,126
+18000426,Tandoor Courtyard,1,Chennai,"27, Mylapore, Chennai",Mylapore,80.283004,13.095343,"Pizza, Bakery, Biryani, Burger",830,Indian Rupees(Rs.),No,No,2,3.2,Orange,Average,415
+18000427,Cedar Plate,1,Bengaluru,"270, Indiranagar, Bengaluru",Indiranagar,77.595200,12.989133,"Chinese, Healthy Food, Italian",2110,Indian Rupees(Rs.),No,Yes,3,4.2,Green,Very Good,510
+18000428,Harvest Garden,1,New Delhi,"230, Rajouri Garden, New Delhi",Rajouri Garden,77.219840,28.574293,"Continental, Seafood, Ice Cream, Mexican",860,Indian Rupees(Rs.),No,Yes,2,2.9,Orange,Average,422
+18000429,Mughal Table,215,London,"287, Camden, London",Camden,-0.165579,51.538043,Mughlai,51,Pounds(£),No,No,2,4.2,Green,Very Good,203
+18000430,Tandoor Co.,216,New York,"176, Brooklyn, New York",Brooklyn,-74.004523,40.734939,"Mithai, North Indian",80,Dollar($),No,Yes,2,2.4,Red,Poor,41
+18000431,Velvet Bowl,1,Mumbai,"50, Fort, Mumbai",Fort,72.888248,19.079426,"Burger, Kebab, Japanese",1830,Indian Rupees(Rs.),Yes,No,3,0.0,White,Not Rated,3
+18000432,Courtyard Garden,1,New Delhi,"210, Karol Bagh, New Delhi",Karol Bagh,77.209121,28.608024,"North Indian, Seafood",955,Indian Rupees(Rs.),No,No,2,2.4,Red,Poor,75
+18000433,Masala Co.,1,Ahmedabad,"295, SG Highway, Ahmedabad",SG Highway,72.606545,23.008055,"Ice Cream, Thai, Mediterranean, Chinese",1455,Indian Rupees(Rs.),No,No,3,3.3,Orange,Average,117
+18000434,Mughal Lounge,1,Chennai,"38, Adyar, Chennai",Adyar,80.285889,13.096680,"Rajasthani, South Indian, American",2035,Indian Rupees(Rs.),No,Yes,3,3.4,Orange,Average,108
+18000435,Maple Eatery,1,Kolkata,"252, Salt Lake, Kolkata",Salt Lake,88.368482,22.577324,"South Indian, Street Food",955,Indian Rupees(Rs.),No,Yes,2,4.6,Dark Green,Excellent,260
+18000436,Cardamom Grill,1,Bengaluru,"95, Jayanagar, Bengaluru",Jayanagar,77.589188,13.002515,"Fast Food, Asian",360,Indian Rupees(Rs.),No,Yes,1,4.2,Green,Very Good,1058
+18000437,Blue Lounge,216,New York,"181, SoHo, New York",SoHo,-73.996130,40.719519,"Pizza, Mughlai, American",63,Dollar($),No,Yes,2,2.2,Red,Poor,436
+18000438,Veranda Courtyard,215,London,"94, Covent Garden, London",Covent Garden,-0.097318,51.489783,Mexican,32,Pounds(£),Yes,No,1,3.1,Orange,Average,330
+18000439,Velvet Terrace,214,Dubai,"162, Al Karama, Dubai",Al Karama,55.266999,25.165023,"Healthy Food, Cafe",226,Emirati Diram(AED),No,No,2,0.0,White,Not Rated,2
+18000440,Banyan Co.,1,Chandigarh,"61, Elante Mall, Chandigarh",Elante Mall,76.806282,30.702741,"Biryani, Rajasthani",1735,Indian Rupees(Rs.),Yes,Yes,3,3.1,Orange,Average,218
+18000441,Harvest Cantina,1,Noida,"257, Sector 18, Noida",Sector 18,77.411231,28.573742,Thai,820,Indian Rupees(Rs.),Yes,Yes,2,4.4,Green,Very Good,1028
+18000442,Veranda Table,1,Kolkata,"28, New Town, Kolkata",New Town,88.351005,22.612375,Pizza,255,Indian Rupees(Rs.),No,Yes,1,3.4,Orange,Average,94
+18000443,Rustic Table,1,Bengaluru,"165, Koramangala, Bengaluru",Koramangala,77.587923,12.938219,"Continental, Seafood, Chinese",385,Indian Rupees(Rs.),No,Yes,1,3.4,Orange,Average,301
+18000444,Saffron Bakehouse,1,Chennai,"160, Velachery, Chennai",Velachery,80.261170,13.113556,"Coastal, North Indian",570,Indian Rupees(Rs.),No,Yes,2,2.7,Orange,Average,248
+18000445,Royal Bowl,1,New Delhi,"72, Khan Market, New Delhi",Khan Market,77.209123,28.582071,"Japanese, Momos",980,Indian Rupees(Rs.),No,Yes,2,3.8,Yellow,Good,903
+18000446,Copper House,1,Hyderabad,"137, Gachibowli, Hyderabad",Gachibowli,78.494789,17.348840,Mediterranean,845,Indian Rupees(Rs.),No,Yes,2,4.8,Dark Green,Excellent,2075
+18000447,Royal Courtyard,166,Doha,"234, Souq Waqif, Doha",Souq Waqif,51.570770,25.256842,"Pizza, Healthy Food, Mexican",163,Qatari Rial(QR),No,No,2,2.6,Orange,Average,115
+18000448,Terrace Pavilion,1,Noida,"297, Sector 104, Noida",Sector 104,77.369780,28.514692,"Italian, Biryani, Fast Food",1135,Indian Rupees(Rs.),No,Yes,2,3.6,Yellow,Good,283
+18000449,Modern Bistro,214,Abu Dhabi,"41, Al Maryah Island, Abu Dhabi",Al Maryah Island,54.343363,24.459614,"Seafood, Biryani",259,Emirati Diram(AED),No,No,2,3.3,Orange,Average,162
+18000450,Little Express,1,Ahmedabad,"164, Navrangpura, Ahmedabad",Navrangpura,72.534351,22.996448,Lebanese,245,Indian Rupees(Rs.),Yes,No,1,4.8,Dark Green,Excellent,920
+18000451,Maple Garden,14,Sydney,"186, Darling Harbour, Sydney",Darling Harbour,151.188133,-33.900239,"Mughlai, Mexican",85,Dollar($),No,Yes,2,3.8,Yellow,Good,233
+18000452,Golden Kitchen,1,Noida,"97, Sector 104, Noida",Sector 104,77.367357,28.501891,"Mediterranean, Chinese",495,Indian Rupees(Rs.),No,No,1,3.0,Orange,Average,138
+18000453,Bistro Roastery,1,Chennai,"172, T. Nagar, Chennai",T. Nagar,80.273177,13.116557,"Chinese, Healthy Food, Momos",980,Indian Rupees(Rs.),No,Yes,2,2.8,Orange,Average,427
+18000454,Heritage Plate,1,New Delhi,"85, Greater Kailash, New Delhi",Greater Kailash,77.227065,28.630555,"Ice Cream, Japanese, Coastal, Kebab",835,Indian Rupees(Rs.),No,Yes,2,4.4,Green,Very Good,1970
+18000455,Harvest Cafe,1,Gurugram,"229, Golf Course Road, Gurugram",Golf Course Road,77.028372,28.443294,"Lebanese, Thai",1280,Indian Rupees(Rs.),No,No,2,4.3,Green,Very Good,1475
+18000456,Ginger Table,216,New York,"94, Brooklyn, New York",Brooklyn,-73.987856,40.744738,"Desserts, Chinese",73,Dollar($),No,Yes,2,3.7,Yellow,Good,451
+18000457,Urban Palace,1,Gurugram,"161, Cyber Hub, Gurugram",Cyber Hub,77.043125,28.432062,"Burger, Mexican, Japanese",5240,Indian Rupees(Rs.),Yes,No,4,3.3,Orange,Average,221
+18000458,Banyan Pantry,214,Abu Dhabi,"209, Al Maryah Island, Abu Dhabi",Al Maryah Island,54.353087,24.451508,"Mithai, Street Food",342,Emirati Diram(AED),No,No,3,2.6,Orange,Average,196
+18000459,Courtyard House,1,Pune,"103, FC Road, Pune",FC Road,73.869390,18.498016,Fast Food,1365,Indian Rupees(Rs.),Yes,Yes,3,2.4,Red,Poor,201
+18000460,Terrace Eatery,1,Bengaluru,"152, Koramangala, Bengaluru",Koramangala,77.565101,13.009009,Bakery,1235,Indian Rupees(Rs.),No,Yes,2,3.1,Orange,Average,415
+18000461,Copper Grill,1,Kolkata,"18, Park Street, Kolkata",Park Street,88.382151,22.540001,"Beverages, Desserts, Italian, Street Food",785,Indian Rupees(Rs.),Yes,No,2,4.3,Green,Very Good,222
+18000462,Velvet Palace,1,Pune,"264, Kothrud, Pune",Kothrud,73.868611,18.522054,"Asian, Italian",370,Indian Rupees(Rs.),No,No,1,3.1,Orange,Average,34
+18000463,Silk House,1,Mumbai,"111, Bandra West, Mumbai",Bandra West,72.916115,19.084296,"Mediterranean, Mughlai",5125,Indian Rupees(Rs.),No,No,4,4.6,Dark Green,Excellent,1952
+18000464,Bamboo Room,189,Cape Town,"72, V&A Waterfront, Cape Town",V&A Waterfront,18.440935,-33.955013,"Rajasthani, Biryani, South Indian",546,Rand(R),Yes,No,2,4.0,Green,Very Good,542
+18000465,Royal Bakehouse,216,New York,"99, Manhattan, New York",Manhattan,-73.966231,40.738868,"Mughlai, Biryani",184,Dollar($),Yes,No,3,2.3,Red,Poor,130
+18000466,Banyan Roastery,1,Kolkata,"184, Ballygunge, Kolkata",Ballygunge,88.359079,22.584104,"Street Food, Seafood",365,Indian Rupees(Rs.),No,No,1,0.0,White,Not Rated,2
+18000467,Classic Pavilion,184,Singapore,"88, Clarke Quay, Singapore",Clarke Quay,103.792960,1.343610,"Continental, Healthy Food, Street Food",85,Dollar($),No,No,2,2.7,Orange,Average,436
+18000468,Oak Cantina,184,Singapore,"42, Clarke Quay, Singapore",Clarke Quay,103.814163,1.379390,Mithai,45,Dollar($),No,No,1,3.8,Yellow,Good,67
+18000469,Spice House,214,Dubai,"131, Dubai Marina, Dubai",Dubai Marina,55.298379,25.216542,Lebanese,174,Emirati Diram(AED),Yes,Yes,2,3.6,Yellow,Good,100
+18000470,Little Pantry,1,Chennai,"167, Adyar, Chennai",Adyar,80.288891,13.054690,American,1060,Indian Rupees(Rs.),No,Yes,2,4.8,Dark Green,Excellent,213
+18000471,Green Pavilion,1,Chandigarh,"265, Sector 35, Chandigarh",Sector 35,76.753545,30.709267,"Thai, Mediterranean",790,Indian Rupees(Rs.),No,Yes,2,4.9,Dark Green,Excellent,1748
+18000472,Green Terrace,1,Gurugram,"265, Sohna Road, Gurugram",Sohna Road,77.061421,28.498711,Beverages,2260,Indian Rupees(Rs.),No,No,3,2.4,Red,Poor,44
+18000473,Copper Kitchen,14,Sydney,"25, Newtown, Sydney",Newtown,151.171436,-33.883143,"Seafood, Mediterranean",90,Dollar($),No,No,2,4.6,Dark Green,Excellent,625
+18000474,Mughal Roastery,1,Noida,"196, Sector 104, Noida",Sector 104,77.371959,28.510559,Ice Cream,1700,Indian Rupees(Rs.),Yes,No,3,2.5,Orange,Average,332
+18000475,Oak Table,14,Sydney,"34, CBD, Sydney",CBD,151.248721,-33.842248,Coastal,117,Dollar($),No,No,2,2.4,Red,Poor,405
+18000476,Green Hub,1,Hyderabad,"128, Begumpet, Hyderabad",Begumpet,78.508390,17.352524,"Asian, Street Food, Mughlai, Fast Food",820,Indian Rupees(Rs.),No,No,2,4.1,Green,Very Good,569
+18000477,Pepper Grill,216,New York,"226, SoHo, New York",SoHo,-73.995114,40.717432,Rajasthani,71,Dollar($),Yes,Yes,2,0.0,White,Not Rated,1
+18000478,Blue Room,1,Bengaluru,"40, Koramangala, Bengaluru",Koramangala,77.611543,12.944463,"Kebab, Thai, Ice Cream",720,Indian Rupees(Rs.),No,Yes,2,3.9,Yellow,Good,159
+18000479,Urban Darbar,1,Kolkata,"236, Park Street, Kolkata",Park Street,88.349991,22.539387,"Beverages, Biryani",670,Indian Rupees(Rs.),No,Yes,2,0.0,White,Not Rated,0
+18000480,Classic Bowl,1,Chandigarh,"73, Sector 35, Chandigarh",Sector 35,76.783786,30.716240,"Mexican, Mediterranean",375,Indian Rupees(Rs.),Yes,Yes,1,4.2,Green,Very Good,42
+18000481,Oak Bar & Grill,1,Jaipur,"213, Malviya Nagar, Jaipur",Malviya Nagar,75.787495,26.900825,"Chinese, Japanese, Healthy Food",1560,Indian Rupees(Rs.),Yes,No,3,3.3,Orange,Average,303
+18000482,Veranda Grill,1,Ahmedabad,"115, Navrangpura, Ahmedabad",Navrangpura,72.569672,23.024062,Italian,570,Indian Rupees(Rs.),No,Yes,2,4.6,Dark Green,Excellent,1060
+18000483,Pepper Pavilion,1,Chennai,"164, Anna Nagar, Chennai",Anna Nagar,80.248899,13.079140,"Thai, Coastal",940,Indian Rupees(Rs.),Yes,Yes,2,0.0,White,Not Rated,1
+18000484,Spice Grill,1,New Delhi,"22, Saket, New Delhi",Saket,77.198622,28.625860,"Mughlai, Mexican",1210,Indian Rupees(Rs.),No,Yes,2,4.1,Green,Very Good,1182
+18000485,Masala House,1,Pune,"143, Shivaji Nagar, Pune",Shivaji Nagar,73.840731,18.513610,"Biryani, Bakery",1670,Indian Rupees(Rs.),Yes,Yes,3,2.6,Orange,Average,149
+18000486,Ember Lounge,1,Chennai,"244, Mylapore, Chennai",Mylapore,80.255452,13.057082,"Mediterranean, Cafe",775,Indian Rupees(Rs.),No,Yes,2,3.3,Orange,Average,254
+18000487,Royal Darbar,1,Gurugram,"181, Golf Course Road, Gurugram",Golf Course Road,77.020328,28.429325,Continental,1140,Indian Rupees(Rs.),Yes,Yes,2,2.4,Red,Poor,98
+18000488,Royal House,1,Pune,"279, Baner, Pune",Baner,73.880950,18.495685,Mediterranean,680,Indian Rupees(Rs.),No,No,2,2.7,Orange,Average,354
+18000489,Pepper Brasserie Sector,1,Noida,"195, Sector 62, Noida",Sector 62,77.373734,28.514869,South Indian,470,Indian Rupees(Rs.),No,Yes,1,4.7,Dark Green,Excellent,1756
+18000490,Spice Diner,1,Chandigarh,"175, Sector 26, Chandigarh",Sector 26,76.795125,30.704397,"Ice Cream, Mughlai, Mexican",2095,Indian Rupees(Rs.),Yes,Yes,3,4.9,Dark Green,Excellent,559
+18000491,Heritage Cafe Sector,1,Chandigarh,"21, Sector 17, Chandigarh",Sector 17,76.764916,30.744270,"Asian, North Indian",1025,Indian Rupees(Rs.),No,No,2,2.6,Orange,Average,86
+18000492,Maple Table,215,London,"167, Soho, London",Soho,-0.157420,51.540093,"Kebab, Seafood, Rajasthani",78,Pounds(£),Yes,No,2,4.3,Green,Very Good,175
+18000493,Maple Diner,216,New York,"87, Midtown, New York",Midtown,-74.031713,40.726811,"Beverages, Kebab",81,Dollar($),No,No,2,2.9,Orange,Average,94
+18000494,Crimson Courtyard,214,Dubai,"81, DIFC, Dubai",DIFC,55.232427,25.200423,"Asian, Thai, Japanese, Lebanese",248,Emirati Diram(AED),No,No,2,4.3,Green,Very Good,1354
+18000495,Cedar Courtyard,1,Chandigarh,"236, Sector 26, Chandigarh",Sector 26,76.772965,30.701272,Biryani,355,Indian Rupees(Rs.),No,Yes,1,4.0,Green,Very Good,827
+18000496,Crimson Grill,216,New York,"217, Manhattan, New York",Manhattan,-73.974400,40.676491,"Chinese, South Indian, Lebanese, Healthy Food",38,Dollar($),No,Yes,1,3.7,Yellow,Good,11
+18000497,Saffron Kitchen,1,Ahmedabad,"118, Navrangpura, Ahmedabad",Navrangpura,72.597435,22.997194,"Healthy Food, Coastal, Burger",440,Indian Rupees(Rs.),No,Yes,1,3.9,Yellow,Good,833
+18000498,Silver Brasserie,214,Abu Dhabi,"92, Khalidiya, Abu Dhabi",Khalidiya,54.379359,24.484804,"Lebanese, Pizza",294,Emirati Diram(AED),Yes,No,3,3.0,Orange,Average,376
+18000499,Rustic Flame,1,Mumbai,"159, Colaba, Mumbai",Colaba,72.916397,19.049145,"Healthy Food, Mexican, Ice Cream, Mithai",1230,Indian Rupees(Rs.),No,Yes,2,0.0,White,Not Rated,0
+18000500,Modern Grill,1,Chandigarh,"182, Elante Mall, Chandigarh",Elante Mall,76.795663,30.706714,Street Food,505,Indian Rupees(Rs.),Yes,No,1,4.1,Green,Very Good,946
+18000501,Oak Darbar,1,Mumbai,"110, Juhu, Mumbai",Juhu,72.857786,19.105519,Fast Food,1330,Indian Rupees(Rs.),Yes,Yes,2,4.1,Green,Very Good,431
+18000502,Olive Table,1,Bengaluru,"237, HSR Layout, Bengaluru",HSR Layout,77.611764,12.971306,Continental,745,Indian Rupees(Rs.),No,Yes,2,2.9,Orange,Average,114
+18000503,Green Garden,1,Hyderabad,"49, Begumpet, Hyderabad",Begumpet,78.467080,17.356447,Rajasthani,970,Indian Rupees(Rs.),No,No,2,4.2,Green,Very Good,1156
+18000504,Copper Flame,1,Chennai,"48, Anna Nagar, Chennai",Anna Nagar,80.241634,13.071426,"Fast Food, Mithai, Desserts",730,Indian Rupees(Rs.),No,Yes,2,3.6,Yellow,Good,127
+18000505,Harvest Pavilion,1,Kolkata,"167, Park Street, Kolkata",Park Street,88.351735,22.578638,Ice Cream,720,Indian Rupees(Rs.),No,No,2,2.2,Red,Poor,136
+18000506,Tandoor Social,189,Cape Town,"183, V&A Waterfront, Cape Town",V&A Waterfront,18.423559,-33.889904,"Momos, Kebab",205,Rand(R),No,No,1,2.5,Orange,Average,437
+18000507,Olive Palace,1,Chandigarh,"292, Sector 26, Chandigarh",Sector 26,76.782406,30.713921,"Momos, Mexican, Asian",1510,Indian Rupees(Rs.),Yes,No,3,3.3,Orange,Average,89
+18000508,Cedar Social,1,Chennai,"45, Mylapore, Chennai",Mylapore,80.298791,13.052106,"Biryani, Kebab",1415,Indian Rupees(Rs.),Yes,Yes,3,2.7,Orange,Average,270
+18000509,Crimson Room,1,Ahmedabad,"245, Navrangpura, Ahmedabad",Navrangpura,72.568838,23.024541,"Healthy Food, Beverages",555,Indian Rupees(Rs.),Yes,Yes,2,2.3,Red,Poor,449
+18000510,Velvet Darbar,1,Chennai,"281, Velachery, Chennai",Velachery,80.298133,13.092962,Ice Cream,315,Indian Rupees(Rs.),No,No,1,0.0,White,Not Rated,0
+18000511,Olive Room,1,Noida,"63, Sector 104, Noida",Sector 104,77.357010,28.528249,"Thai, Continental",840,Indian Rupees(Rs.),No,Yes,2,4.6,Dark Green,Excellent,1223
+18000512,Ginger Flame,1,Ahmedabad,"36, Prahlad Nagar, Ahmedabad",Prahlad Nagar,72.610208,23.047059,"Mughlai, Pizza, Continental",1335,Indian Rupees(Rs.),No,No,3,4.1,Green,Very Good,60
+18000513,Bistro Bar & Grill Darling,14,Sydney,"45, Darling Harbour, Sydney",Darling Harbour,151.206565,-33.891479,"Healthy Food, Biryani, Mexican",116,Dollar($),No,Yes,2,4.1,Green,Very Good,474
+18000514,Veranda Bakehouse,189,Cape Town,"177, Camps Bay, Cape Town",Camps Bay,18.434444,-33.930751,"Coastal, Healthy Food",1049,Rand(R),Yes,Yes,3,3.4,Orange,Average,271
+18000515,Ember Plate,1,Jaipur,"124, C-Scheme, Jaipur",C-Scheme,75.759810,26.932122,"Thai, Asian, Rajasthani, Desserts",1165,Indian Rupees(Rs.),Yes,Yes,3,4.2,Green,Very Good,107
+18000516,Harvest Roastery,1,Mumbai,"31, Powai, Mumbai",Powai,72.885160,19.088202,"Desserts, South Indian, Italian",4045,Indian Rupees(Rs.),Yes,No,4,3.4,Orange,Average,155
+18000517,Ginger Courtyard,1,Hyderabad,"171, Madhapur, Hyderabad",Madhapur,78.517426,17.399585,Ice Cream,415,Indian Rupees(Rs.),No,No,1,3.2,Orange,Average,192
+18000518,Olive Express,1,Ahmedabad,"173, Navrangpura, Ahmedabad",Navrangpura,72.555396,23.058927,"Fast Food, North Indian, Beverages",400,Indian Rupees(Rs.),No,No,1,3.4,Orange,Average,367
+18000519,Green Bar & Grill,1,Hyderabad,"89, Banjara Hills, Hyderabad",Banjara Hills,78.515058,17.412627,Ice Cream,2130,Indian Rupees(Rs.),Yes,Yes,3,2.3,Red,Poor,394
+18000520,Modern Cantina,1,Pune,"37, Kothrud, Pune",Kothrud,73.857148,18.500104,"Burger, Desserts, Seafood, Healthy Food",1040,Indian Rupees(Rs.),No,Yes,2,3.6,Yellow,Good,257
+18000521,Coastal Pavilion,1,Jaipur,"61, C-Scheme, Jaipur",C-Scheme,75.811085,26.936240,"Burger, Thai, Chinese",745,Indian Rupees(Rs.),No,No,2,2.9,Orange,Average,77
+18000522,Velvet Grill,1,Bengaluru,"12, MG Road, Bengaluru",MG Road,77.571095,12.944830,"Asian, Biryani",1960,Indian Rupees(Rs.),Yes,Yes,3,2.6,Orange,Average,282
+18000523,Silver Plate,166,Doha,"145, Souq Waqif, Doha",Souq Waqif,51.513773,25.273244,Burger,173,Qatari Rial(QR),No,No,2,3.9,Yellow,Good,849
+18000524,Oak Pavilion,216,New York,"213, SoHo, New York",SoHo,-73.979582,40.686133,"Chinese, Thai",46,Dollar($),No,No,1,4.5,Dark Green,Excellent,68
+18000525,Golden Roastery,1,Bengaluru,"259, Malleshwaram, Bengaluru",Malleshwaram,77.608607,12.942995,"Continental, Bakery, Biryani",955,Indian Rupees(Rs.),No,Yes,2,3.3,Orange,Average,283
+18000526,Harvest Terrace,1,Kolkata,"240, New Town, Kolkata",New Town,88.383034,22.547378,"Momos, Kebab, Biryani",675,Indian Rupees(Rs.),No,Yes,2,4.4,Green,Very Good,585
+18000527,Terrace Plate,1,Chandigarh,"11, Elante Mall, Chandigarh",Elante Mall,76.789292,30.699424,"Thai, Healthy Food, Italian, Lebanese",720,Indian Rupees(Rs.),No,No,2,4.8,Dark Green,Excellent,832
+18000528,Tandoor Grill,214,Dubai,"53, Downtown Dubai, Dubai",Downtown Dubai,55.253050,25.232931,"Rajasthani, Ice Cream, Beverages",125,Emirati Diram(AED),Yes,No,1,0.0,White,Not Rated,0
+18000529,Veranda Table New,1,Kolkata,"247, New Town, Kolkata",New Town,88.344989,22.585189,"Pizza, Mithai, Coastal, Street Food",1015,Indian Rupees(Rs.),Yes,Yes,2,4.0,Green,Very Good,812
+18000530,Lotus Eatery,1,Pune,"227, Shivaji Nagar, Pune",Shivaji Nagar,73.888153,18.542852,"Healthy Food, Desserts, Mediterranean",1695,Indian Rupees(Rs.),Yes,Yes,3,0.0,White,Not Rated,3
+18000531,Rustic Table,1,Hyderabad,"139, Secunderabad, Hyderabad",Secunderabad,78.486966,17.379250,Pizza,1835,Indian Rupees(Rs.),Yes,Yes,3,4.7,Dark Green,Excellent,671
+18000532,Nutmeg Hub,1,Jaipur,"146, Vaishali Nagar, Jaipur",Vaishali Nagar,75.776362,26.951254,"Chinese, Coastal",490,Indian Rupees(Rs.),No,Yes,2,2.6,Orange,Average,154
+18000533,Royal Terrace,1,Jaipur,"60, Malviya Nagar, Jaipur",Malviya Nagar,75.756797,26.949571,"Fast Food, Healthy Food, Thai, Asian",925,Indian Rupees(Rs.),No,Yes,2,3.0,Orange,Average,177
+18000534,Classic Lounge,1,Mumbai,"205, Lower Parel, Mumbai",Lower Parel,72.881925,19.079781,Coastal,795,Indian Rupees(Rs.),No,Yes,2,4.6,Dark Green,Excellent,2060
+18000535,Terrace Kitchen,1,Kolkata,"117, Esplanade, Kolkata",Esplanade,88.381338,22.552419,"Ice Cream, Seafood, Fast Food",360,Indian Rupees(Rs.),No,Yes,1,0.0,White,Not Rated,1
+18000536,Rustic Room,1,Mumbai,"284, Juhu, Mumbai",Juhu,72.890722,19.101504,"Healthy Food, Continental, Mediterranean",920,Indian Rupees(Rs.),No,No,2,3.8,Yellow,Good,302
+18000537,Green Grill,1,New Delhi,"135, Khan Market, New Delhi",Khan Market,77.211780,28.590257,"Cafe, North Indian, Desserts",530,Indian Rupees(Rs.),No,No,1,2.4,Red,Poor,379
+18000538,Urban Flame,1,Pune,"63, Koregaon Park, Pune",Koregaon Park,73.870449,18.486566,"Lebanese, Mediterranean, Ice Cream, Continental",600,Indian Rupees(Rs.),No,No,2,4.6,Dark Green,Excellent,1830
+18000539,Copper Co.,214,Dubai,"77, DIFC, Dubai",DIFC,55.274636,25.233939,"Mithai, Italian, Healthy Food",282,Emirati Diram(AED),Yes,Yes,2,0.0,White,Not Rated,3
+18000540,Courtyard Plate,214,Dubai,"14, DIFC, Dubai",DIFC,55.264154,25.183805,"Thai, North Indian",374,Emirati Diram(AED),Yes,No,3,4.3,Green,Very Good,1172
+18000541,Nutmeg Roastery,14,Sydney,"18, Surry Hills, Sydney",Surry Hills,151.201027,-33.844525,"Chinese, Mithai, Street Food",215,Dollar($),No,No,3,3.5,Yellow,Good,255
+18000542,Cedar House,1,Hyderabad,"174, Madhapur, Hyderabad",Madhapur,78.518959,17.362645,Bakery,1965,Indian Rupees(Rs.),Yes,Yes,3,3.3,Orange,Average,297
+18000543,Oak Darbar,1,Pune,"68, Baner, Pune",Baner,73.862122,18.546943,"Kebab, Coastal",1055,Indian Rupees(Rs.),No,Yes,2,2.7,Orange,Average,384
+18000544,Golden House,1,Chandigarh,"247, Sector 35, Chandigarh",Sector 35,76.778081,30.713725,"South Indian, Biryani, Seafood",765,Indian Rupees(Rs.),No,Yes,2,3.9,Yellow,Good,981
+18000545,Golden Pantry,1,Ahmedabad,"22, Prahlad Nagar, Ahmedabad",Prahlad Nagar,72.582132,23.005714,"Momos, Beverages",1465,Indian Rupees(Rs.),Yes,No,3,3.2,Orange,Average,401
+18000546,Olive Pantry,1,Chennai,"75, Velachery, Chennai",Velachery,80.288722,13.064156,"Rajasthani, Mexican, Mediterranean",2020,Indian Rupees(Rs.),Yes,No,3,3.4,Orange,Average,437
+18000547,Maple Cafe,1,Jaipur,"292, MI Road, Jaipur",MI Road,75.772893,26.895136,"Kebab, Fast Food, Desserts",640,Indian Rupees(Rs.),Yes,No,2,3.8,Yellow,Good,80
+18000548,Crimson Cantina,166,Doha,"177, West Bay, Doha",West Bay,51.549023,25.263848,Chinese,108,Qatari Rial(QR),No,No,1,2.9,Orange,Average,272
+18000549,Maple Roastery,1,Bengaluru,"270, Jayanagar, Bengaluru",Jayanagar,77.622445,12.974955,"Mexican, Momos",965,Indian Rupees(Rs.),No,Yes,2,2.8,Orange,Average,48
+18000550,Modern Pantry,1,Noida,"132, Sector 104, Noida",Sector 104,77.385752,28.550761,"Bakery, Desserts",490,Indian Rupees(Rs.),No,No,1,4.8,Dark Green,Excellent,358
+18000551,Pepper Co.,1,Chandigarh,"65, Sector 17, Chandigarh",Sector 17,76.791537,30.730608,"Mexican, Mithai",950,Indian Rupees(Rs.),Yes,Yes,2,3.5,Yellow,Good,447
+18000552,Silver Courtyard,216,New York,"277, Manhattan, New York",Manhattan,-74.025105,40.717197,"Mughlai, Desserts, Italian",26,Dollar($),No,No,1,3.1,Orange,Average,321
+18000553,Urban Junction,166,Doha,"283, The Pearl, Doha",The Pearl,51.519098,25.261773,"Coastal, American",279,Qatari Rial(QR),No,No,2,2.4,Red,Poor,89
+18000554,Crimson Bar & Grill,1,Jaipur,"56, C-Scheme, Jaipur",C-Scheme,75.767513,26.939232,Mughlai,740,Indian Rupees(Rs.),No,Yes,2,4.1,Green,Very Good,55
+18000555,Cedar Diner,1,Hyderabad,"26, Begumpet, Hyderabad",Begumpet,78.448720,17.356503,"Mexican, Beverages",1780,Indian Rupees(Rs.),Yes,No,3,2.7,Orange,Average,388
+18000556,Little Pavilion,1,New Delhi,"131, Connaught Place, New Delhi",Connaught Place,77.169018,28.609494,"Mexican, Beverages",1140,Indian Rupees(Rs.),Yes,Yes,2,4.0,Green,Very Good,525
+18000557,Urban Courtyard,1,Gurugram,"281, DLF Phase 4, Gurugram",DLF Phase 4,76.994191,28.493419,"Seafood, Coastal, Mexican",1750,Indian Rupees(Rs.),Yes,Yes,3,3.4,Orange,Average,375
+18000558,Heritage Cafe,1,Gurugram,"44, DLF Phase 4, Gurugram",DLF Phase 4,77.038045,28.467416,"Continental, American, Thai",1675,Indian Rupees(Rs.),No,No,3,4.6,Dark Green,Excellent,460
+18000559,Classic Bakehouse,1,Jaipur,"247, Malviya Nagar, Jaipur",Malviya Nagar,75.787206,26.897651,"Coastal, Kebab, American",280,Indian Rupees(Rs.),No,Yes,1,4.8,Dark Green,Excellent,968
+18000560,Grand Bar & Grill,1,Gurugram,"70, DLF Phase 4, Gurugram",DLF Phase 4,77.010630,28.499308,"Bakery, Cafe",1770,Indian Rupees(Rs.),Yes,No,3,4.6,Dark Green,Excellent,1615
+18000561,Green Bar & Grill,1,New Delhi,"58, Saket, New Delhi",Saket,77.184402,28.649748,Thai,1265,Indian Rupees(Rs.),No,No,2,3.2,Orange,Average,382
+18000562,Heritage Express,1,Hyderabad,"95, Banjara Hills, Hyderabad",Banjara Hills,78.471528,17.415147,Thai,1010,Indian Rupees(Rs.),No,Yes,2,3.5,Yellow,Good,300
+18000563,Little Social,1,Bengaluru,"219, Jayanagar, Bengaluru",Jayanagar,77.586019,12.985250,"Mithai, Bakery",895,Indian Rupees(Rs.),No,No,2,3.6,Yellow,Good,403
+18000564,Royal Lounge,166,Doha,"126, Souq Waqif, Doha",Souq Waqif,51.528709,25.248008,"Coastal, Asian",250,Qatari Rial(QR),Yes,No,2,2.7,Orange,Average,230
+18000565,Saffron Courtyard,1,Mumbai,"62, Powai, Mumbai",Powai,72.902882,19.063886,"Coastal, Mithai, Cafe",2500,Indian Rupees(Rs.),Yes,No,3,3.4,Orange,Average,360
+18000566,Ginger Bowl,1,Hyderabad,"178, Gachibowli, Hyderabad",Gachibowli,78.524910,17.385330,Cafe,490,Indian Rupees(Rs.),No,No,1,3.8,Yellow,Good,982
+18000567,Terrace Co.,1,Jaipur,"121, C-Scheme, Jaipur",C-Scheme,75.776010,26.911050,Asian,830,Indian Rupees(Rs.),Yes,No,2,3.6,Yellow,Good,454
+18000568,Courtyard Lounge,1,Jaipur,"108, Vaishali Nagar, Jaipur",Vaishali Nagar,75.825958,26.901655,Bakery,255,Indian Rupees(Rs.),No,No,1,2.5,Orange,Average,57
+18000569,Copper Hub,1,Kolkata,"245, Esplanade, Kolkata",Esplanade,88.389698,22.570522,"Street Food, Biryani, Rajasthani, Bakery",570,Indian Rupees(Rs.),Yes,No,2,3.8,Yellow,Good,851
+18000570,Maple Brasserie,1,Chandigarh,"52, Elante Mall, Chandigarh",Elante Mall,76.794481,30.726756,Cafe,415,Indian Rupees(Rs.),No,No,1,4.8,Dark Green,Excellent,1213
+18000571,Spice Room,1,Ahmedabad,"133, Navrangpura, Ahmedabad",Navrangpura,72.558748,23.000039,"Cafe, Momos, Mughlai",270,Indian Rupees(Rs.),No,No,1,4.2,Green,Very Good,544
+18000572,Cedar House,1,New Delhi,"235, Connaught Place, New Delhi",Connaught Place,77.221164,28.585217,"Fast Food, Chinese, Desserts",1030,Indian Rupees(Rs.),Yes,No,2,2.6,Orange,Average,449
+18000573,Urban Cantina,1,Hyderabad,"101, Jubilee Hills, Hyderabad",Jubilee Hills,78.493359,17.352735,"Burger, South Indian, North Indian",995,Indian Rupees(Rs.),No,No,2,4.2,Green,Very Good,248
+18000574,Blue Roastery,1,Noida,"106, Gardens Galleria, Noida",Gardens Galleria,77.362401,28.544543,Ice Cream,280,Indian Rupees(Rs.),No,Yes,1,3.6,Yellow,Good,74
+18000575,Bistro Bakehouse,1,Chandigarh,"149, Sector 17, Chandigarh",Sector 17,76.813636,30.766864,"Healthy Food, Biryani",790,Indian Rupees(Rs.),No,Yes,2,3.4,Orange,Average,185
+18000576,Grand Roastery,184,Singapore,"45, Clarke Quay, Singapore",Clarke Quay,103.796323,1.350071,"Seafood, Mithai, Mexican, Ice Cream",108,Dollar($),No,Yes,2,3.0,Orange,Average,445
+18000577,Cardamom Eatery,1,Kolkata,"262, Park Street, Kolkata",Park Street,88.382941,22.550156,"Ice Cream, Japanese, North Indian",300,Indian Rupees(Rs.),No,No,1,3.2,Orange,Average,461
+18000578,Bamboo Bistro,1,New Delhi,"136, Saket, New Delhi",Saket,77.240349,28.633892,"Chinese, Italian",1975,Indian Rupees(Rs.),Yes,Yes,3,3.1,Orange,Average,337
+18000579,Golden Palace,1,Jaipur,"97, MI Road, Jaipur",MI Road,75.749910,26.930682,"Thai, Bakery",865,Indian Rupees(Rs.),Yes,Yes,2,3.0,Orange,Average,97
+18000580,Terrace Kitchen,14,Sydney,"76, Darling Harbour, Sydney",Darling Harbour,151.169711,-33.840766,"Coastal, Mughlai",114,Dollar($),No,No,2,2.5,Orange,Average,102
+18000581,Velvet Garden,14,Sydney,"192, Surry Hills, Sydney",Surry Hills,151.175904,-33.878891,"Rajasthani, Pizza, Street Food, American",136,Dollar($),No,No,3,4.8,Dark Green,Excellent,533
+18000582,Royal Pavilion,1,Jaipur,"97, Vaishali Nagar, Jaipur",Vaishali Nagar,75.769230,26.922710,"Mediterranean, Rajasthani",540,Indian Rupees(Rs.),No,Yes,2,3.6,Yellow,Good,206
+18000583,Nutmeg Darbar,1,Chandigarh,"275, Sector 35, Chandigarh",Sector 35,76.764501,30.756613,American,1315,Indian Rupees(Rs.),No,Yes,3,3.2,Orange,Average,395
+18000584,Bamboo Bistro,1,Jaipur,"94, MI Road, Jaipur",MI Road,75.798112,26.906353,Thai,510,Indian Rupees(Rs.),No,No,2,3.8,Yellow,Good,778
+18000585,Spice House,214,Abu Dhabi,"249, Al Maryah Island, Abu Dhabi",Al Maryah Island,54.405231,24.441367,Ice Cream,117,Emirati Diram(AED),No,Yes,1,3.1,Orange,Average,461
+18000586,Rustic Diner,1,Ahmedabad,"88, SG Highway, Ahmedabad",SG Highway,72.571277,23.020294,"Japanese, Italian, Burger",775,Indian Rupees(Rs.),Yes,Yes,2,4.6,Dark Green,Excellent,1528
+18000587,Mughal Junction,1,Hyderabad,"29, Begumpet, Hyderabad",Begumpet,78.512165,17.360920,Continental,590,Indian Rupees(Rs.),No,Yes,2,3.8,Yellow,Good,887
+18000588,Artisan Flame,1,Noida,"12, Sector 104, Noida",Sector 104,77.363961,28.542883,"Bakery, Kebab",695,Indian Rupees(Rs.),No,Yes,2,4.1,Green,Very Good,30
+18000589,Banyan Kitchen,1,Hyderabad,"245, Jubilee Hills, Hyderabad",Jubilee Hills,78.467953,17.367918,"Thai, Mediterranean, Continental, Asian",275,Indian Rupees(Rs.),No,Yes,1,3.6,Yellow,Good,420
+18000590,Copper Bistro,184,Singapore,"266, Tanjong Pagar, Singapore",Tanjong Pagar,103.804672,1.380175,"Chinese, Cafe, Italian",151,Dollar($),Yes,No,3,3.1,Orange,Average,165
+18000591,Cedar Cantina,1,Gurugram,"17, Golf Course Road, Gurugram",Golf Course Road,77.036284,28.482911,Coastal,620,Indian Rupees(Rs.),No,No,1,4.8,Dark Green,Excellent,1721
+18000592,Saffron Pantry,215,London,"111, Camden, London",Camden,-0.111295,51.540264,"Mexican, Mithai",117,Pounds(£),Yes,No,3,4.3,Green,Very Good,1077
+18000593,Crimson Express,216,New York,"215, Manhattan, New York",Manhattan,-74.002905,40.727256,"South Indian, Chinese",94,Dollar($),No,No,2,3.1,Orange,Average,72
+18000594,Blue Cafe,214,Abu Dhabi,"295, Khalidiya, Abu Dhabi",Khalidiya,54.369260,24.469817,Beverages,355,Emirati Diram(AED),No,No,3,2.3,Red,Poor,93
+18000595,Golden Co.,1,Noida,"170, Sector 62, Noida",Sector 62,77.395854,28.560164,"Seafood, Thai, Desserts",695,Indian Rupees(Rs.),No,No,2,3.9,Yellow,Good,1149
+18000596,Nutmeg Garden,1,Ahmedabad,"27, Prahlad Nagar, Ahmedabad",Prahlad Nagar,72.545700,23.041857,"Mithai, Seafood, Bakery, Chinese",300,Indian Rupees(Rs.),No,Yes,1,4.7,Dark Green,Excellent,332
+18000597,Urban Plate,1,Ahmedabad,"95, Bodakdev, Ahmedabad",Bodakdev,72.607409,23.057163,"Mexican, Momos, American",1440,Indian Rupees(Rs.),No,Yes,3,3.3,Orange,Average,294
+18000598,Velvet Lounge,216,New York,"290, Brooklyn, New York",Brooklyn,-74.025763,40.728022,"Rajasthani, Mediterranean, Burger",47,Dollar($),Yes,No,1,4.9,Dark Green,Excellent,1722
+18000599,Olive Courtyard,166,Doha,"190, The Pearl, Doha",The Pearl,51.568377,25.284841,Beverages,108,Qatari Rial(QR),No,Yes,1,3.4,Orange,Average,434
+18000600,Blue Pavilion,1,Pune,"176, Kothrud, Pune",Kothrud,73.856334,18.503689,"South Indian, Bakery",460,Indian Rupees(Rs.),No,Yes,1,2.4,Red,Poor,17
+18000601,Banyan Junction,1,Jaipur,"61, MI Road, Jaipur",MI Road,75.761589,26.896235,"Mexican, Lebanese",1335,Indian Rupees(Rs.),Yes,Yes,3,3.7,Yellow,Good,166
+18000602,Maple Hub,1,Pune,"30, Koregaon Park, Pune",Koregaon Park,73.890657,18.500012,"Fast Food, Biryani, Coastal",725,Indian Rupees(Rs.),No,No,2,3.9,Yellow,Good,444
+18000603,Coastal Darbar,1,Chennai,"203, Anna Nagar, Chennai",Anna Nagar,80.294817,13.119262,"Biryani, Continental",2015,Indian Rupees(Rs.),Yes,No,3,3.7,Yellow,Good,417
+18000604,Artisan Brasserie,1,Chandigarh,"219, Sector 26, Chandigarh",Sector 26,76.810564,30.706892,"Seafood, Bakery",960,Indian Rupees(Rs.),No,No,2,2.6,Orange,Average,130
+18000605,Tandoor Cantina,1,Gurugram,"159, Sector 29, Gurugram",Sector 29,77.056895,28.474776,"Healthy Food, Pizza, Rajasthani, Street Food",930,Indian Rupees(Rs.),No,Yes,2,4.9,Dark Green,Excellent,1148
+18000606,Masala Junction,14,Sydney,"65, Darling Harbour, Sydney",Darling Harbour,151.186216,-33.862999,"Fast Food, Asian, Biryani",71,Dollar($),Yes,No,2,3.2,Orange,Average,130
+18000607,Copper Courtyard,1,Mumbai,"144, Lower Parel, Mumbai",Lower Parel,72.879118,19.106072,"Bakery, South Indian",560,Indian Rupees(Rs.),No,No,1,0.0,White,Not Rated,0
+18000608,Little Bar & Grill,1,Chandigarh,"241, Sector 26, Chandigarh",Sector 26,76.805300,30.735651,"American, Pizza, Mediterranean",1970,Indian Rupees(Rs.),Yes,No,3,4.8,Dark Green,Excellent,1217
+18000609,Harvest Pantry,1,Gurugram,"120, Sohna Road, Gurugram",Sohna Road,77.038382,28.438168,"Mughlai, Mediterranean",550,Indian Rupees(Rs.),No,No,1,4.4,Green,Very Good,160
+18000610,Courtyard Cafe,1,Pune,"76, Koregaon Park, Pune",Koregaon Park,73.834310,18.531838,"Street Food, Mughlai",1090,Indian Rupees(Rs.),No,No,2,3.9,Yellow,Good,796
+18000001,Grand Cafe,189,Cape Town,"42, Camps Bay, Cape Town",Camps Bay,18.453328,-33.929557,Momos,1332,Rand(R),No,No,4,3.1,Orange,Average,452
+18000013,Crimson Co.,1,Jaipur,"118, Vaishali Nagar, Jaipur",Vaishali Nagar,75.782584,26.883205,"Street Food, Mexican, Bakery, Asian",655,Indian Rupees(Rs.),No,No,2,4.8,Dark Green,Excellent,781
+18000045,Terrace Junction,214,Dubai,"174, Jumeirah, Dubai",Jumeirah,55.282874,25.208040,"Lebanese, Biryani",199,Emirati Diram(AED),No,No,2,4.2,Green,Very Good,266
+18000102,Heritage Bowl,184,Singapore,"253, Orchard Road, Singapore",Orchard Road,103.812620,1.359551,"Fast Food, Burger, Street Food, Pizza",71,Dollar($),No,No,2,3.6,Yellow,Good,390
+18000251,Silk Hub,1,Pune,"164, FC Road, Pune",FC Road,73.892996,18.551819,"Beverages, Mexican",565,Indian Rupees(Rs.),No,No,2,3.2,Orange,Average,36
+18000401,Bistro House,1,Ahmedabad,"222, Navrangpura, Ahmedabad",Navrangpura,72.566830,23.049209,"Cafe, Mughlai",385,Indian Rupees(Rs.),No,No,1,3.0,Orange,Average,172

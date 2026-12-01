@@ -1,0 +1,21 @@
+[
+  {
+    "id": "q_1796123315997_1ukr",
+    "query": "SELECT cuisine, COUNT(*) AS restaurant_count, ROUND(AVG(aggregate_rating), 2) AS avg_rating FROM zomato_restaurants LATERAL VIEW explode(split(cuisines, ',')) t AS cuisine WHERE aggregate_rating > 0 GROUP BY cuisine ORDER BY restaurant_count DESC LIMIT 5;",
+    "rowCount": 5,
+    "executionTimeMs": 29.56,
+    "mode": "DEMO",
+    "status": "Success",
+    "executedAt": "2026-12-01T11:08:35.997Z"
+  },
+  {
+    "id": "q_1796123290265_ieve",
+    "query": "SELECT cuisine, COUNT(*) AS restaurant_count FROM zomato_restaurants LATERAL VIEW explode(split(cuisines, ',')) t AS cuisine GROUP BY cuisine ORDER BY restaurant_count DESC LIMIT 5;",
+    "rowCount": 0,
+    "executionTimeMs": 1,
+    "mode": "DEMO",
+    "status": "Error",
+    "errorMessage": "Unexpected clause near \"VIEW explode(split(cuisines, ',')) t AS cuisine\"",
+    "executedAt": "2026-12-01T11:08:10.265Z"
+  }
+]

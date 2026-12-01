@@ -1,0 +1,6 @@
+{
+  "name": "Zomato Analytics",
+  "description": "Big Data Restaurant Intelligence Platform for Zomato Restaurant Data Analysis using Apache Hadoop, HDFS, and Apache Hive.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
